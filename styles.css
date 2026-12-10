@@ -75,3 +75,47 @@ hr {
     border-top: 1px solid #eee;
     margin: 2rem 0;
 }
+
+.bill {
+    margin: 2rem 0;
+    padding: 1rem 1.25rem;
+    background: #fff1e5;
+    border-top: 3px solid #222;
+    font-size: 0.9rem;
+}
+
+.bill p {
+    margin: 0;
+}
+
+.bill .bill-venue {
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.bill .bill-address {
+    color: #666;
+    margin-bottom: 0.75rem;
+}
+
+.bill table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.bill td {
+    padding: 0.15rem 0;
+    vertical-align: top;
+}
+
+.bill td:last-child {
+    text-align: right;
+    padding-left: 1rem;
+    white-space: nowrap;
+}
+
+.bill .bill-total td {
+    font-weight: bold;
+    border-top: 1px solid #ccc;
+    padding-top: 0.4rem;
+}
