@@ -76,6 +76,11 @@ hr {
     margin: 2rem 0;
 }
 
+hr.chapter-break {
+    border-top: 2px solid #999;
+    margin: 3rem 0;
+}
+
 .bill {
     margin: 2rem 0;
     padding: 1rem 1.25rem;
