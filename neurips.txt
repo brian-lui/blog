@@ -714,7 +714,7 @@ A lone woman mans the Cohere booth, where there's a pile of branded shirts out f
 
 The Apple booth has a demonstration of local agentic coding. It's on a MacBook Pro and four Mac Studios. Seems like a bother when the cloud is just there. Google, NVIDIA, and Microsoft are here too, the booth attendants slightly too eager. You're not big enough — yet — so you pass them by.
 
-The nerd corner is all speed-math, chess, brain teasers, all that big brain IOI stuff. There's a raffle for an expensive GPU, and you overhear people saying Carlsberg is going to play a simultaneous chess match tomorrow. Not your scene, but good for them. You move on.
+The nerd corner is all speed-math, chess, brain teasers, all that big brain IOI stuff. There's a raffle for an expensive GPU, and you overhear people saying Carlsberg is going to play some exhibition chess games tomorrow. Not your scene, but good for them. You move on.
 
 This next section is all inference, nice. Runpod, Baseten, even Mistral AI. Those guys are still around? Fantastique! You chat with some of the people here. They're all happy to shoot the shit. A few other founders and startup people are milling around too, and you get to see what they're building. RL environments and agentic commerce are trending.
 
@@ -752,9 +752,22 @@ December 9 — Dinner and Afterparty
 
 ***
 
-Dec 10 expo hall closes at 1:00pm. People there packing things up, empty booths, people with wheeled suitcases through the lobby, etc
-Reminders of SF/London: e.g. a London-time or SF-time video call, an old browser tab showing SF weather, click next week of Google Calendar
-24-hour check-in reminders
+December 10 — Morning
+
+- Late wake after the late night.
+- Visit the expo hall around 11:00am. A few booths are already empty. People are packing things up. Cardboard shipping boxes stacked in piles, ready. People with wheeled suitcases moving through the lobby. Banners coming down. Posters packed away.
+- Olivia won't be here, she has a morning lab breakfast. She confirms lunch: "Yes, let's have lunch today." (or something slightly more formal than usual)
+- You wander around. A crowd of people at the nerd corner are gathered around a big "IMC Chess Challenge" sign. A messy-looking guy is playing a bespectacled Asian guy. You know that IMC stands for "IM Magnus Carlsberg". He's a big deal in the chess world.
+- You duck back into your hotel room. You open the laptop, misclick the calendar into next week's rainbow of all-hands meetings, Q1 roadmap, investor update, then [return and click on the Google Meet link.] You have a quick chat with Steve. He says 50,000 of the lines are a copy of a dataset that it pasted for a test and didn't delete. The other 25,000 lines look mostly fine...? Almost done working on it.
+- "See you Monday, Steve."
+
+***
+
+
+
+
+
+Reminders of SF/London: e.g. a London-time or SF-time video call, an old browser tab showing SF weather, click next week of Google Calendar, 24-hour check-in reminders
 
 
 
@@ -783,14 +796,21 @@ Romance beats:
 - Thinks more about it. He didn't push back. Did I tell her what I want?
 - Next meeting, they meet.
 - You're summoning your courage to tell her what you think.
+- Olivia wants to say something. But she sees your face. She tells you to say what's on your mind.
+- Jarvis tells Olivia, he's been thinking about it. Agrees with her logic. Can't find any flaw in it. But he can't accept it. Olivia: why not? Jarvis: I'd rather try, if you would too. I don't care if it gets messy. I'd take that. I might regret it. But I wouldn't regret trying.
 - Olivia tells Jarvis, I didn't ask my mates about us. I told my dad everything. He just listened and asked me to describe you. I described you. I asked him what he thinks. He just said, Olivia, follow your heart. New paragraph/she pauses. He's from Leeds.
 - ... Yorkshire. Leeds. Nevermind. It's, just, rare to hear that from him.
-- Jarvis tells Olivia, he's been thinking about it. Agrees with her logic. Can't find any flaw in it. But he can't accept it. Olivia: why not? Jarvis: I'd rather try, if you would too. I don't care if it gets messy. I'd take that. I might regret it. But I wouldn't regret trying.
 - Epilogue: 6–12 months of back-and-forth flights proving it’s real
 - Epilogue: Olivia—who is already feeling slightly restless in her London mech-interp bubble—transfers to an SF office. "See what the fuss is about". Reason: It’s a huge pay bump, great for her CV, and low-risk because she knows she can always move back to London in a couple of years.
 - Epilogue: The startup does well. Raises a Series B. They need someone to head their London office for the European market. Someone with energy, agency, initiative, whatever you call it.
-- Bill: Highbury cafe, in GBP. Note: This venue is not in Sydney. You're welcome, you knucklehead.
 
+Bill:
+[
+███████ Highbury, ██ ████████ ████, London N5 ███ 
+███████ pour over, x2, £17.60
+Croissant, Butter + Jam, x2, £10.00
+Note: This venue is inaccessible from the NeurIPS Sydney conference location. You're welcome, you knucklehead.
+]
 
 
 Another coffee place: Primary, Potts Point
