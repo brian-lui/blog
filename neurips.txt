@@ -737,15 +737,83 @@ Marrickville Pork Roll, 16 Steam Mill Lane, Haymarket NSW 2000
 ]
 ***
 
-December 9 — Dinner and Afterparty
+December 9 — Dinner
 
-- Dinner with Olivia at Fleur De Mizu (Take the 194 bus, 5 minutes walk from Hyatt, 15 minute bus. FLEUR DE MIZU, Shop 6/128 Sailors Bay Rd, Northbridge NSW 2063).
-- Flavour beat: it crosses the Sydney Harbour Bridge. Describe
-- Jarvis tells Olivia about it. Olivia is really impressed. Asks a lot of questions. Jarvis happily answers.
-- Says he's going to a warehouse afterparty. Asks Olivia if she wants to come. "You'll find it unbearable but you might like trying it once"
-- Olivia says sure. Goes. Take Uber to the place.
+Olivia's wearing her nice midi dress and earrings again — but with ballet flats this time — as she meets you at the Hyatt lobby. You hug her and compliment her style, and you walk a few minutes to the bus stop. You can't wait to tell her all about it.
+
+"So I saw this talk about distilling frontier reasoning traces, and I figured it would help us, too. I mean, how often do you need a frontier model for a routine inventory restock?"
+
+"Mm-hmm." Olivia's turned completely towards you, looking at you intently with those big brown eyes. God, you've never felt so seen.
+
+"So I told Steve, our technical founder, about it and he said I could go ahead. Inference is really expensive so every bit counts."
+
+The bus arrives, a blue-and-white single-decker. Most of the seats are taken but there's an empty pair three rows from the back. You let Olivia have the window seat.
+
+"This route takes us across the Harbour Bridge, it's nice. Anyway, I sleep on it for a day. Get my subconscious working on it. Trust the intuition, you know?"
+
+"That's smart!"
+
+"Yeah. I didn't sense any red flags, so then the next day I get an agent swarm on it. Wow, look at the view."
+
+The bus is rumbling across the bridge, and you see ferries leaving white trails behind them, water taxis idling, sailboats parked along the shore, and some kind of grimacing clown face structure, all of it gleaming in the late sun, postcard-perfect. Actually, the clown face is kind of scary. There's this square high-rise tower all by itself that looks out of place, too. They do city planning differently here.
+
+Olivia's face is right up against the window. She sits back and leans into you as the bus comes off the bridge. Both of you remain silent for a while as you wind your way through the leafy streets. You press the bell and get off right outside Fleur de Mizu. You tell Olivia that this is tonight's restaurant and she looks at you, one eyebrow raised.
+
+"With a commitment to quality seasonal ingredients and a passion for culinary creativity, Fleur de Mizu aims to offer a fine dining experience in Northbridge that truly delights the senses. Our warm, intimate atmosphere creates the perfect setting for memorable dining, where guests can savour the essence of French–Japanese cuisine at its best."
+
+"Can't wait to savour the essence of French–Japanese cuisine at its best."
+
+The very French waiter leads you to your table and hands you each a menu. You suggest the three-course menu; Olivia chooses the scallops, duck, and éclair, while you go for the steak tartare, fish, and soufflé. He nods, in French, and whisks the menus away.
+
+You lean forward, palms on the white tablecloth. "After a few hours, the autonomous agents were finished. Seventy-five thousand lines of code. Too much to manually review."
+
+"I can imagine. What did you do?"
+
+"All the tests passed. I asked the orchestrator for an impact summary, and it estimated that inference spend would almost halve. So I sent it to Steve."
+
+"Wait, the whole seventy-five thousand lines?"
+
+"Yeah, it's more important to push it out the door. We can always revert if there are problems. Plus I can get the agents to tidy up the tech debt later."
+
+You see Olivia swallow hard. "Fascinating. Wonder what Steve will think?"
+
+"He likes it. He's checking it with his own agent swarm to make sure it's good."
+
+"Wow..." She's so impressed that she's speechless. You really like sharing things with her.
+
+The food arrives, one course after another, and it's really good. You give some of your food to Olivia to taste, and she gives some of hers for you to taste. It's more French than Japanese but the Japanese additions enhance the French things. Halfway through the main course, she says, "You really know how to ship fast." You love that Olivia's so perceptive. 
+
+You talk for a while more over dessert, and then tell her about a warehouse afterparty. "It's part of the party scene here. They rent out a big warehouse and get a DJ and some lighting and people dance. This one's heavy on the Bay Area types. Do you want to come? You'll find it unbearable but you might like trying it once."
+
+"Well, if you put it that way, how could I refuse? I have a morning meeting tomorrow, but one late night won't kill me."
+
+You grin and call an Uber to take you back across the harbour.
+
+Bill:
+[
+Fleur de Mizu, Shop 6/128 Sailors Bay Rd, Northbridge NSW 2063
+Formules, 3 courses x2 $198
+
+Les Entrées
+St Jacques en Sous-Bois — Hokkaido scallops, shiitake & farro fricassée, tomato concassé, morel cream, chervil, rayu x1
+Tartare des Deux Rives — Wagyu MB9+ striploin, cornichon, caper, takana, chive, shallot oil, egg yolk, parmesan, nori lavosh x1
+
+Les Plats
+Canard Rubis — Saké-marinated duck breast, rhubarb zuke & gel, maple-glazed roast & purée of beetroot, clove & ginger jus x1 +$5
+Roi Doré des Mers — Charred Hiramasa kingfish loin, belly & lobster korokke, fennel & saffron purée, bisque x1 +$3
+
+Les Desserts
+Éclair au Kinako — Pâte à choux, salted caramel, pecan, kinako montée, praline ice cream x1
+Soufflé d’Uji — Strawberry soufflé, almond & matcha frangipane, Kyoto Uji matcha ice cream x1 +$4
+
+Sansho Highball x1, $22
+Japanese Margarita x1, $24
+]
+
+
 ***
-- Comedy stuff, SF culture / Olivia. Based this on the Gradient Descent warehouse party
+December 9 — Afterparty
+- Comedy stuff, SF culture / Olivia. Based this on the Gradient Descent warehouse party in Marrickville
 - Back to Jarvis' hotel room. "Oh, by the way, I've already loosened the bedsheets." After sex, they make plans for the next day. Then she goes back to her room because she has an early meeting. Jarvis offers to walk her back, but he's in his underwear and Olivia says she'll manage the 5-minute trek.
 - End on a reflective Jarvis note: the room still smells good. They say you should trust your nose, because it likes people with compatible immune systems.
 
