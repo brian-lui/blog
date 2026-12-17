@@ -755,7 +755,7 @@ The bus arrives, a blue-and-white single-decker. Most of the seats are taken but
 
 "Yeah. I didn't sense any red flags, so then the next day I get an agent swarm on it. Wow, look at the view."
 
-The bus is rumbling across the bridge, and you see ferries leaving white trails behind them, water taxis idling, sailboats parked along the shore, and some kind of grimacing clown face structure, all of it gleaming in the late sun, postcard-perfect. Actually, the clown face is kind of scary. There's this square high-rise tower all by itself that looks out of place, too. They do city planning differently here.
+The bus is rumbling across the bridge, and you see ferries leaving white trails behind them, water taxis idling, sailboats moored along the shore, and some kind of grimacing clown face structure, all of it gleaming in the late sun, postcard-perfect. Actually, the clown face is kind of scary. There's this square high-rise tower all by itself that looks out of place, too. They do city planning differently here.
 
 Olivia's face is right up against the window. She sits back and leans into you as the bus comes off the bridge. Both of you remain silent for a while as you wind your way through the leafy streets. You press the bell and get off right outside Fleur de Mizu. You tell Olivia that this is tonight's restaurant and she looks at you, one eyebrow raised.
 
@@ -783,7 +783,11 @@ You see Olivia swallow hard. "Fascinating. Wonder what Steve will think?"
 
 The food arrives, one course after another, and it's really good. You give some of your food to Olivia to taste, and she gives some of hers for you to taste. It's more French than Japanese but the Japanese additions enhance the French things. Halfway through the main course, she says, "You really know how to ship fast." You love that Olivia's so perceptive. 
 
-You talk for a while more over dessert, and then tell her about a warehouse afterparty. "It's part of the party scene here. They rent out a big warehouse and get a DJ and some lighting and people dance. This one's heavy on the Bay Area types. Do you want to come? You'll find it unbearable but you might like trying it once."
+Dessert's served. Olivia rubs her chin and looks up towards the ceiling. "We'd never accept a pull request that big. But it's different at a startup, right? Every day counts. Tech debt doesn't matter if you run out of money."
+
+She looks back at you and grins. "I can't say I approve, but I can't say I disapprove, either."
+
+You laugh. She's right, it's not exactly textbook best practice. As the dessert plates are cleared, you tell her about the warehouse afterparty you're going to next. "It's part of the party scene here. They rent out a big warehouse and get a DJ and some lighting and people dance. This one's heavy on the Bay Area types. Do you want to come? You'll find it unbearable but you might like trying it once."
 
 "Well, if you put it that way, how could I refuse? I have a morning meeting tomorrow, but one late night won't kill me."
 
