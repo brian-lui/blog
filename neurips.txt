@@ -830,7 +830,7 @@ December 10 — Morning
 - Visit the expo hall around 11:00am. A few booths are already empty. People are packing things up. Cardboard shipping boxes stacked in piles, ready. People with wheeled suitcases moving through the lobby. Banners coming down. Posters packed away.
 - Olivia won't be here, she has a morning lab breakfast. She confirms lunch: "Yes, let's have lunch today." (or something slightly more formal than usual)
 - You wander around. A crowd of people at the nerd corner are gathered around a big "IMC Chess Challenge" sign. A messy-looking guy is playing a bespectacled Asian guy. You know that IMC stands for "IM Magnus Carlsberg". He's a big deal in the chess world.
-- You duck back into your hotel room. You open the laptop, misclick the calendar into next week's rainbow of all-hands meetings, Q1 roadmap, investor update, then [return and click on the Google Meet link.] You have a quick chat with Steve. He says 50,000 of the lines are a copy of a dataset that it pasted for a test and didn't delete. The other 25,000 lines look mostly fine...? Almost done working on it.
+- You duck back into your hotel room. You open the laptop, misclick the calendar into next week's rainbow of all-hands meetings, Q1 roadmap, investor update, then [return and click on the Google Meet link.] You have a quick chat with Steve. He says 72,000 of the lines are a mock dataset that it forgot to delete. The other 3,000 lines look mostly fine...? Almost done working on it.
 - "See you Monday, Steve."
 
 ***
