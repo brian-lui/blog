@@ -834,7 +834,7 @@ You lead her to an open spot and dance with her. You don't know how to dance. Sh
 
 You dance more, you don't know how long. Everyone here seems incredibly happy, almost ecstatic. You try to get really into it to experience it. It's nice, but you can't replicate their bliss.
 
-You've worked up a sweat, so you mime holding an invisible cup and bringing it to your mouth. Olivia nods and goes with you to the bar counter. All the drinks are non-alcoholic. "It's BYOB," the bartender says. You get a soda water each.
+You've worked up a sweat, so you mime holding an invisible cup and bringing it to your mouth. Olivia nods and goes with you to the refreshment area. There's a big plastic tank filled with water, but there aren't any cups around. A woman lends you her empty water bottle and you take off the cap, dunk it in the water, and drink it all in one go. You refill it for Olivia who drinks it, then you give it back with a "thanks".
 
 Refreshed, you notice there's an entrance leading outside to the back. As you go to check it out, a guy in tiny blue-mirrored shades offers you some "pingers". You don't know what that is. You decline and go outdoors.
 
@@ -854,7 +854,7 @@ The woman with the blue highlights gives a thumbs-up. "I took the ferry to Manly
 
 The buzzcut man blinks. "Oh, I assumed you were from SF too... never mind. How are you liking NeurIPS? Found any good restaurants?"
 
-Olivia takes a sip of her soda water. You recommend NEURIPS SYDNEY: A SUGGESTED 7-DAY ITINERARY to them, then cross to another group. This one's all startups. One guy's building an agentic workflow for walking your dog, while another one's crafting bowling balls with real-time AI-native gyroscopes. Olivia opens her mouth to say something, but then closes it again. You tell them about your agentic workflows for optimising supply chains, and they seem suitably impressed.
+You recommend NEURIPS SYDNEY: A SUGGESTED 7-DAY ITINERARY to them, then cross to another group. This one's all startups. One guy's building an agentic workflow for walking your dog, while another one's crafting bowling balls with real-time AI-native gyroscopes. Olivia opens her mouth to say something, but then closes it again. You tell them about your agentic workflows for optimising supply chains, and they seem suitably impressed.
 
 Olivia pats you on the forearm. You ask her if she wants to head back, and she does, so you get an Uber back to Crowne Plaza.
 
@@ -889,9 +889,9 @@ You lie on the bed. The bed still smells good. They say you should trust your no
 Bill:
 [
 Gradient Descent Warehouse Afterparty, 43-45 Sydney Street, Marrickville NSW 2204
-Entry x2 
+Entry x2 $80
 Pingers x0
-Schweppes Soda Water 250ml x2 $16
+Water x2 $0
 Note: NEURIPS SYDNEY: A SUGGESTED 7-DAY ITINERARY does not encourage or condone use of "pingers", whatever they may be.
 ]
 ***
