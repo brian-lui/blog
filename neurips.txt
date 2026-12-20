@@ -830,11 +830,11 @@ Olivia leans in, cupping a hand beside your ear. "This is a proper rave, isn't i
 
 It is, probably. People are standing, dancing in place. Reminds you of the swaying sunflower in Plants vs Zombies with the silly smile on its face. No one's making conversation here, but occasional shouts and cheers pass through the crowd. You say something back to Olivia, but it's too loud for her to hear. 
 
-You lead her to an open spot and dance with her. You don't know how to dance. She seems like she does know how to dance, but she just holds both of your hands and moves with you to the beat. It feels pretty nice. You've never been to a warehouse rave before, but you like the vibe.
+You lead her to an open spot and dance with her. You don't know how to dance. She seems like she does, but she just holds both of your hands and moves with you to the beat. It feels pretty nice. You've never been to a warehouse rave before, but you like the vibe.
 
 You dance more, you don't know how long. Everyone here seems incredibly happy, almost ecstatic. You try to get really into it to experience it. It's nice, but you can't replicate their bliss.
 
-You've worked up a sweat, so you mime holding an invisible cup and bringing it to your mouth. Olivia nods and goes with you to the refreshment area. There's a big plastic tank filled with water, but there aren't any cups around. A woman lends you her empty water bottle and you take off the cap, dunk it in the water, and drink it all in one go. You refill it for Olivia who drinks it, then you give it back with a "thanks".
+You've worked up a sweat, so you mime holding an invisible cup and bringing it to your mouth. Olivia nods and goes with you to the refreshment area. There's a big plastic tank of water. You grab a plastic cup and fill it from the spigot and drink it all in one go, then fill it again for Olivia, who drinks it too.
 
 Refreshed, you notice there's an entrance leading outside to the back. As you go to check it out, a guy in tiny blue-mirrored shades offers you some "pingers". You don't know what that is. You decline and go outdoors.
 
@@ -846,7 +846,7 @@ You join the first group that looks open.
 
 An Asian man with a buzzcut says, "We were just saying how amazing Sydney is. It's like a dream city."
 
-The woman with the blue highlights gives a thumbs-up. "I took the ferry to Manly. Amazing views and then Manly beach is out of this world, miles and miles of perfect sand and surf. I'm from California and even I was impressed! Where are you guys from?"
+A woman with the blue highlights gives a thumbs-up. "I took the ferry to Manly. Amazing views and then Manly beach is out of this world, miles and miles of perfect sand and surf. I'm from California and even I was impressed! Where are you guys from?"
 
 "Same, I'm from San Fran," you say — she seems to grimace for a millisecond.
 
@@ -878,7 +878,7 @@ You help her take off her dress, and she lies down on top of the untucked sheet,
 
 You're both sitting on the bed, leaning against the headboard. A bunched-up pillow digs into your lower back.
 
-Olivia checks her watch. She sighs. "I have an early breakfast with the Matryoshka SAE working group. I'd better get going." 
+Olivia checks her watch. She sighs. "I have an early breakfast with the Matryoshka SAE working group. I need a few hours of sleep. I'd better get going." 
 
 You offer to walk her back. She looks at your bare chest and boxers, and laughs. "I'll manage the five-minute trek."
 
@@ -889,9 +889,9 @@ You lie on the bed. The bed still smells good. They say you should trust your no
 Bill:
 [
 Gradient Descent Warehouse Afterparty, 43-45 Sydney Street, Marrickville NSW 2204
-Entry x2 $80
-Pingers x0
-Water x2 $0
+Entry x2, $80
+Pingers, x0
+Water x2, $0
 Note: NEURIPS SYDNEY: A SUGGESTED 7-DAY ITINERARY does not encourage or condone use of "pingers", whatever they may be.
 ]
 ***
