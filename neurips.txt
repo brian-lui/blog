@@ -898,35 +898,32 @@ Note: NEURIPS SYDNEY: A SUGGESTED 7-DAY ITINERARY does not encourage or condone 
 ]
 ***
 
-December 10 — Morning
+December 10 — Lunch
 
 - Late wake after the late night. Skip the potato breakfast today.
-- Text Olivia something friendly. She confirms, "Yes, let's have lunch today." more formal than usual
+- Text Olivia something friendly. She replies, "I can't do lunch but we should have dinner." more formal than usual
 - Visit the expo hall around 11:00am. A few booths are already empty. People are packing things up. Cardboard shipping boxes stacked in piles, ready. People with wheeled suitcases moving through the lobby. Banners coming down. Posters packed away.
 - You wander around. A crowd of people at the nerd corner are gathered around a big "IMC Chess Challenge" sign. A messy-looking guy is playing a bespectacled Asian guy. You know that IMC stands for "IM Magnus Carlsberg". He's a big deal in the chess world.
 - You duck back into your hotel room. You open the laptop, misclick the calendar into next week's rainbow of all-hands meetings, Q1 roadmap, investor update, then [return and click on the Google Meet link.] You have a quick chat with Steve. He says 72,000 of the lines are a mock dataset that it forgot to delete. The other 3,000 lines look mostly fine...? Almost done working on it.
 - "See you Monday, Steve."
 - Yeah, you'll see Steve on Monday.
-
-***
-December 10 Lunch
-
-- Olivia is polite and pleasant, but more guarded
-- Jarvis is a bit unsure what's happened
-- Check the expo hall. Nothing's on.
+- Lunch by himself
 - Go for a walk by himself
-- Back at hotel, shower, get ready for dinner with Olivia'
+- Back at hotel, shower, get ready for dinner with Olivia
 
 ***
 
 December 10 Dinner
-- Jarvis tells Olivia, I've dated women before. But I've never fallen in love before.
-- [Should Olivia says she's fallen in love too?]
-- Olivia says, she really likes Jarvis. But my brain tells me this can't work because we'll be an ocean away.
+- Olivia looks tired. She hugs Jarvis. Jarvis pulls her in close.
+- Olivia more hesitant. She explores how to say it
+- Jarvis feels like something is wrong, but lets Olivia speak
+- Olivia says, the week is ending. We'll be flying back to London/SF. We'll be an ocean away
+- Olivia says, she really likes Jarvis. Much more than I intended to. But my brain tells me this can't work.
 - She apologises. She says, let's enjoy the rest of the week together. But let's not spoil it afterwards trying to make long distance work.
 - Jarvis shocked. Frozen
 - Jarvis eyes wet. "Olivia..."
-- Eat the lunch in silence.
+- Jarvis doesn't know what to say.
+- Eat the dinner in silence.
 - Show them both very sad.
 
 
