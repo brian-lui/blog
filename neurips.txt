@@ -901,30 +901,80 @@ Note: NEURIPS SYDNEY: A SUGGESTED 7-DAY ITINERARY does not encourage or condone 
 December 10 — Lunch
 
 - Late wake after the late night. Skip the potato breakfast today.
-- Text Olivia something friendly. She replies, "I can't do lunch but we should have dinner." more formal than usual
-- Visit the expo hall around 11:00am. A few booths are already empty. People are packing things up. Cardboard shipping boxes stacked in piles, ready. People with wheeled suitcases moving through the lobby. Banners coming down. Posters packed away.
-- You wander around. A crowd of people at the nerd corner are gathered around a big "IMC Chess Challenge" sign. A messy-looking guy is playing a bespectacled Asian guy. You know that IMC stands for "IM Magnus Carlsberg". He's a big deal in the chess world.
+- Text Olivia something friendly. She replies, "I can't do lunch but we should have dinner. Maybe something casual." more formal than usual
+- Visit the expo hall around 11:00am. A crowd of people is at the nerd corner are gathered around a big "IMC Chess Challenge" sign. A messy-looking guy is playing a bespectacled Asian guy. You know that IMC stands for "IM Magnus Carlsberg". He's a big deal in the chess world.
+- You wander around to the other areas. A few booths are already empty. People are packing things up. Cardboard shipping boxes stacked in piles, ready. People with wheeled suitcases moving through the lobby. Banners coming down. Posters packed away.
 - You duck back into your hotel room. You open the laptop, misclick the calendar into next week's rainbow of all-hands meetings, Q1 roadmap, investor update, then [return and click on the Google Meet link.] You have a quick chat with Steve. He says 72,000 of the lines are a mock dataset that it forgot to delete. The other 3,000 lines look mostly fine...? Almost done working on it.
 - "See you Monday, Steve."
 - Yeah, you'll see Steve on Monday.
-- Lunch by himself
-- Go for a walk by himself
+- Take T4 from Town Hall to Kings Cross, walk. Late lunch by himself at Primary in Potts Point. Coffee and croissant. Guidebook recital to the barista. Still doesn't taste anything special.
+- Decide to walk back. Half hour walk. King's Cross, Museum, Hyde Park. Jarvis in a contemplative mood.
 - Back at hotel, shower, get ready for dinner with Olivia
 
 ***
 
 December 10 Dinner
 - Olivia looks tired. She hugs Jarvis. Jarvis pulls her in close.
+- Gumshara
+- Make stilted small talk. Matroyshka meeting, etc. She says she had a late afternoon call with her lab. 
 - Olivia more hesitant. She explores how to say it
 - Jarvis feels like something is wrong, but lets Olivia speak
 - Olivia says, the week is ending. We'll be flying back to London/SF. We'll be an ocean away
 - Olivia says, she really likes Jarvis. Much more than I intended to. But my brain tells me this can't work.
 - She apologises. She says, let's enjoy the rest of the week together. But let's not spoil it afterwards trying to make long distance work.
-- Jarvis shocked. Frozen
-- Jarvis eyes wet. "Olivia..."
-- Jarvis doesn't know what to say.
+- Jarvis shocked. Frozen.
+- Looks at Olivia. She's thought this through.
+- Jarvis. "Olivia... is that what you want?"
+- Olivia doesn't meet his eyes.
+- Jarvis doesn't know what to say. He doesn't want to make it harder for her.
 - Eat the dinner in silence.
-- Show them both very sad.
+- Leave. They both stand there, unsure whether to hug or not. Wave goodbye.
+- Bill: Has an extra note. [Note: Jesus Christ] or similar
+***
+
+December 11 Breakfast
+- Jarvis eating potatoes at hotel.
+- Considers going to the expo, but not feeling it. Goes back to room and messages Steve
+- The PR is in prod. No problems so far. Steve congratulates Jarvis.
+- Jarvis types "yay great" or something, but show that he's not feeling it
+- Says he'll check in later.
+- Decides to take a nap before lunch
+- The guidebook's bill has an extra entry: Note: This is pathetic. Please see lunch recommendation.
+
+***
+
+December 11 Lunch
+
+- The guidebook sends a notification to Jarvis's phone. Jarvis thinks, I didn't even know it could do that. They're adding way too much stuff to JavaScript. He opens the notification. It just says:
+	NEURIPS SYDNEY: A SUGGESTED 7-DAY ITINERARY
+	"IF YOU MESS THIS UP, I WILL END YOU. GET IT TOGETHER."
+	[OK]
+- Jarvis clicks OK to dismiss the message. Wait, what does that mean? If *I* mess this up? She's the one ending it!
+- Haven't even thought of what to do for lunch. Consult guidebook
+- Guidebook shows a spinning pleading-face as the loading emoji
+- Even the guidebooks' abandoned me, Jarvis thinks.
+- Close the guidebook. 
+- Hmm. Okay, I'll just have anything.
+- Wanders around, goes into a GYG
+- Orders a burrito. Sits down. Takes a bite. What is this crap?
+- Thinks more about it. He didn't push back. Did I tell her what I want?
+- Eats more of the burrito. Replaying, thinking. Doesn't even notice the taste.
+- No, I didn't tell her what I want.
+- Finish the burrito. Notice that it's not very good.
+- I should tell her what I want. She would want to know.
+- Taps on his phone
+
+***
+
+December 11 Afternoon
+
+- You're summoning your courage to tell her what you think.
+- Olivia wants to say something. But she sees your face. She tells you to say what's on your mind.
+- Jarvis tells Olivia, he's been thinking about it. Agrees with her logic. Can't find any flaw in it. But he can't accept it. Olivia: why not? Jarvis: I'd rather try, if you would too. I don't care if it gets messy. I'd take that. I might regret it. But I wouldn't regret trying.
+- Olivia tells Jarvis, I didn't ask my mates about us. I told my dad everything. He just listened and asked me to describe you. I described you. I asked him what he thinks. He just said, Olivia, follow your heart. New paragraph/she pauses. He's from Leeds.
+- ... Yorkshire. Leeds. Nevermind. It's, just, rare to hear that from him.
+
+***
 
 
 
@@ -943,20 +993,7 @@ Take it easy on Dec 12
 
 
 Romance beats:
-
-- The guidebook's bill has extra entries that are like "This guy ignores all my recommendations, does his own thing, but they can't even make this work? Morons. What is this guy's problem? I'm going to kick his fucking ass."
-- Next chapter, the guidebook sends a notification to Jarvis's phone. Jarvis thinks, I didn't even know it could do that. They're adding way too much stuff to JavaScript. He opens the notification. It just says:
-	NEURIPS SYDNEY: A SUGGESTED 7-DAY ITINERARY
-	"IF YOU MESS THIS UP, I WILL END YOU. GET IT TOGETHER."
-	[OK]
-- Jarvis clicks OK to dismiss the message. Wait, what does that mean? If *I* mess this up? She's the one ending it!
-- Thinks more about it. He didn't push back. Did I tell her what I want?
 - Next meeting, they meet.
-- You're summoning your courage to tell her what you think.
-- Olivia wants to say something. But she sees your face. She tells you to say what's on your mind.
-- Jarvis tells Olivia, he's been thinking about it. Agrees with her logic. Can't find any flaw in it. But he can't accept it. Olivia: why not? Jarvis: I'd rather try, if you would too. I don't care if it gets messy. I'd take that. I might regret it. But I wouldn't regret trying.
-- Olivia tells Jarvis, I didn't ask my mates about us. I told my dad everything. He just listened and asked me to describe you. I described you. I asked him what he thinks. He just said, Olivia, follow your heart. New paragraph/she pauses. He's from Leeds.
-- ... Yorkshire. Leeds. Nevermind. It's, just, rare to hear that from him.
 - Epilogue: 6–12 months of back-and-forth flights proving it’s real
 - Epilogue: Olivia—who is already feeling slightly restless in her London mech-interp bubble—transfers to an SF office. "See what the fuss is about". Reason: It’s a huge pay bump, great for her CV, and low-risk because she knows she can always move back to London in a couple of years.
 - Epilogue: The startup does well. Raises a Series B. They need someone to head their London office for the European market. Someone with energy, agency, initiative, whatever you call it.
