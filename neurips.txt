@@ -900,16 +900,34 @@ Note: NEURIPS SYDNEY: A SUGGESTED 7-DAY ITINERARY does not encourage or condone 
 
 December 10 — Morning
 
-- Late wake after the late night.
+- Late wake after the late night. Skip the potato breakfast today.
+- Text Olivia something friendly. She confirms, "Yes, let's have lunch today." more formal than usual
 - Visit the expo hall around 11:00am. A few booths are already empty. People are packing things up. Cardboard shipping boxes stacked in piles, ready. People with wheeled suitcases moving through the lobby. Banners coming down. Posters packed away.
-- Olivia won't be here, she has a morning lab breakfast. She confirms lunch: "Yes, let's have lunch today." (or something slightly more formal than usual)
 - You wander around. A crowd of people at the nerd corner are gathered around a big "IMC Chess Challenge" sign. A messy-looking guy is playing a bespectacled Asian guy. You know that IMC stands for "IM Magnus Carlsberg". He's a big deal in the chess world.
 - You duck back into your hotel room. You open the laptop, misclick the calendar into next week's rainbow of all-hands meetings, Q1 roadmap, investor update, then [return and click on the Google Meet link.] You have a quick chat with Steve. He says 72,000 of the lines are a mock dataset that it forgot to delete. The other 3,000 lines look mostly fine...? Almost done working on it.
 - "See you Monday, Steve."
+- Yeah, you'll see Steve on Monday.
+
+***
+December 10 Lunch
+
+- Olivia is polite and pleasant, but more guarded
+- Jarvis is a bit unsure what's happened
+- Check the expo hall. Nothing's on.
+- Go for a walk by himself
+- Back at hotel, shower, get ready for dinner with Olivia'
 
 ***
 
-
+December 10 Dinner
+- Jarvis tells Olivia, I've dated women before. But I've never fallen in love before.
+- [Should Olivia says she's fallen in love too?]
+- Olivia says, she really likes Jarvis. But my brain tells me this can't work because we'll be an ocean away.
+- She apologises. She says, let's enjoy the rest of the week together. But let's not spoil it afterwards trying to make long distance work.
+- Jarvis shocked. Frozen
+- Jarvis eyes wet. "Olivia..."
+- Eat the lunch in silence.
+- Show them both very sad.
 
 
 
@@ -917,22 +935,18 @@ Reminders of SF/London: e.g. a London-time or SF-time video call, an old browser
 
 
 
-Rest of week:
-Olivia - skips the big auditorium talks on Dec 8/9/10. Might drop in for a coffee or lunch. Otherwise would be at invite-only events: low-key researcher/lab dinners, a small group of nerdy people. Wouldn't bring Jarvis. Would bring Jarvis to a pub night after a dinner.
+
 
 On Dec 11, she attends a workshop: Interpretability as a Science: Toward Rigorous Foundations for Understanding LLMs. She'd drop in and out, but definitely be there for the posters and breakout sessions. A few hundred people, spicy questions, more informal. The bubble is popping.
 Take it easy on Dec 12
 
-Jarvis - expo hall on Dec 8/9/10. 9:00 AM – 5:00 PM on Tue Dec 8 & Wed Dec 9, then closes early at 1:00 PM on Thu Dec 10. 
-Loads of invites to VC rooftop open bars, AI founder mixers, and startup infra parties. Basically SF style networking. Would bring Olivia, if she's interested. Olivia would go to one, out of curiosity and because Jarvis asked her.
+
 
 
 
 
 Romance beats:
-- Jarvis tells Olivia, I've dated women before. But I've never fallen in love before.
-- Olivia tells Jarvis, my brain tells me this can't work because we'll be an ocean away.
-- She apologises. She says, let's enjoy this week together. But let's not spoil it afterwards trying to make long distance work. Show them both very sad.
+
 - The guidebook's bill has extra entries that are like "This guy ignores all my recommendations, does his own thing, but they can't even make this work? Morons. What is this guy's problem? I'm going to kick his fucking ass."
 - Next chapter, the guidebook sends a notification to Jarvis's phone. Jarvis thinks, I didn't even know it could do that. They're adding way too much stuff to JavaScript. He opens the notification. It just says:
 	NEURIPS SYDNEY: A SUGGESTED 7-DAY ITINERARY
