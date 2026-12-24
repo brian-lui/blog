@@ -938,18 +938,21 @@ Plain croissant, $7.50
 December 10 Dinner
 - Olivia looks tired. She hugs Jarvis. Jarvis pulls her in close.
 - Gumshara
-- Make stilted small talk. Matroyshka meeting, etc. She says she had a late afternoon call with her lab. 
+- Jarvis recites Gumshara introduction. Olivia smiles (show: slightly tired/sad, but genuine smile), doesn't say anything.
+- Make stilted small talk. Matryoshka meeting, etc. She says she had a late afternoon call with her lab.
 - Olivia more hesitant. She explores how to say it
 - Jarvis feels like something is wrong, but lets Olivia speak
-- Olivia says, the week is ending. We'll be flying back to London/SF. We'll be an ocean away
-- Olivia says, she really likes Jarvis. Much more than I intended to. But my brain tells me this can't work.
+- Olivia says, the week is ending. We'll be flying back to London/SF. We'll be more than an ocean away
+- Olivia says, she really likes Jarvis. Much more than I intended to. But long distance... I've done it before. We'll look forward to it, at first. Then no more. Then it becomes a chore. We'll cancel. We'll drift apart. I don't want to feel like that about you, Jarvis.
 - She apologises. She says, let's enjoy the rest of the week together. But let's not spoil it afterwards trying to make long distance work.
 - Jarvis shocked. Frozen.
 - Looks at Olivia. She's thought this through.
 - Jarvis. "Olivia... is that what you want?"
 - Olivia doesn't meet his eyes.
+- "I think it's the sensible thing to do."
 - Jarvis doesn't know what to say. He doesn't want to make it harder for her.
-- Eat the dinner in silence.
+- Since she's thought this through, he defers to her choice. "Okay, then."
+- You eat the noodles. She eats the noodles.
 - Leave. They both stand there, unsure whether to hug or not. Wave goodbye.
 - Bill: Has an extra note. Note: Bloody hell.
 ***
@@ -1017,7 +1020,14 @@ Romance beats:
 - Next meeting, they meet.
 - Epilogue part 1: 9 months of back-and-forth flights proving it’s real
 - Epilogue part 2: Olivia—who is already feeling slightly restless in her London mech-interp bubble—transfers to an SF office. "See what the fuss is about". Reason: It’s a huge pay bump, great for her CV, and low-risk because she knows she can always move back to London in a couple of years.
-- Epilogue part 3: Olivia finds SF a bit too intense. But the startup does well. Raises a Series B. They need someone to head their London office for the European market. Someone with energy, agency, initiative, whatever you call it.
+- Epilogue part 3: Olivia finds SF a bit too intense. She doesn't tell Jarvis directly. But Jarvis notices. He brings it up with her. Olivia says both have their plusses and minuses. Jarvis says, Olivia, you can tell me. Olivia says she does prefer London to SF. But that she prefers being in SF with him to being in London long-distance.
+- Jarvis is agentic. He make things happen.
+- The startup does well, raises a Series B.
+- Jarvis calls an informal meeting with Steve and Howard. He presents a huge pitch deck/presentation, saying that we're seeing a lot more potential in the European market. We should consider setting up a London office to manage the Europe business. We should look for someone with energy, agency, initiative to head it, let's search for a suitable candidate.
+- "Okay, Jarvis, we'll need to search hard for this person. Really need to rack our brains to think of someone."
+- Jarvis swallows. Steve and Howard look at each other. Then they burst into laughter at the same time.
+- Howard pats Jarvis on the shoulder. "We'll miss seeing you around the... San Fran... office."
+- Howard hugs Jarvis. Then Steve hugs Jarvis.
 
 Bill:
 [
@@ -1026,6 +1036,3 @@ Bill:
 Croissant, Butter + Jam, x2, £10.00
 Note: This venue is inaccessible from the NeurIPS Sydney conference location. You're welcome, you knucklehead.
 ]
-
-
-Another coffee place: Primary, Potts Point
