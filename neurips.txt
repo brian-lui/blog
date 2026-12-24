@@ -945,7 +945,7 @@ Olivia smiles at you. But she doesn't say anything, just goes inside, where the 
 
 You break the silence. "Long day?"
 
-Her voice is quiet and thin. "I had the Matryoshka meeting in the morning. Then a late afternoon call with my lab."
+Her voice is thin, quiet. "I had the Matryoshka meeting in the morning. Then a late afternoon call with my lab."
 
 "How was the meeting?"
 
@@ -971,7 +971,7 @@ You look into her eyes. Your body won't move.
 
 She's not moving, either. She's just looking back at you.
 
-She must have thought this through. You've never done long-distance before, but it does sound like that could happen. You don't know what to say.
+She must have thought this through. You've never done long-distance before, but it does sound like that could happen.
 
 Someone calls out a number, then again. "Jarvis, that's us."
 
@@ -985,9 +985,9 @@ You still don't know what to say. You don't want to make things harder for her. 
 
 You eat the noodles. She eats the noodles.
 
-You pay the bill and walk outside. You face Olivia, an arm's length apart. You start to lift your arms, but they fall back down to your sides.
+You walk outside. You face Olivia, an arm's length apart. You start to lift your arms, but they fall back down to your sides.
 
-"See you later, Olivia," you find yourself saying.
+"See you later, Olivia."
 
 Bill:
 [
