@@ -937,15 +937,15 @@ Plain croissant, $7.50
 
 December 10 — Dinner
 
-You're standing outside Gumshara, where they serve ramen in an excessively thick broth. Olivia walks up, and her eyes are a bit red. That early breakfast must have made her tired. She hugs you, and you pull her in close. She doesn't release the hug for a long time.
+You're standing outside Gumshara, a ramen place. Olivia walks up, and her eyes are a bit red. That early breakfast must have made her tired. She hugs you, and you pull her in close. She doesn't release the hug for a long time.
 
 When she finally does, you say, "Our soup is made by traditional Japanese way to cook which only uses fresh pork bone and water. NO MSG and No Thickener are used. The richness of the soup comes from the marrow of the bone and the soft bone."
 
-Olivia smiles at you. But she doesn't say anything, just goes inside, where the waitress leads you to your table.
+Olivia smiles at you. But she doesn't say anything, just goes inside, where the waitress leads you to your table. You order a tonkotsu ramen, and Olivia gets the same.
 
-You [break the silence]. "Long day?"
+You break the silence. "Long day?"
 
-Her voice is [quiet and thin]. "I had the Matryoshka meeting in the morning. Then a late afternoon call with my lab."
+Her voice is quiet and thin. "I had the Matryoshka meeting in the morning. Then a late afternoon call with my lab."
 
 "How was the meeting?"
 
@@ -963,7 +963,7 @@ She breathes in quick. "I really, really like you. Much more than I intended to.
 
 "We'll look forward to the daily call, at first. Then not as much. Then one day you'll cancel the call, and I'll just feel relieved."
 
-She rests her hand on yours before taking it back. "I don't want to feel like that about you, Jarvis."
+She rests her hand on yours before taking it back. "I don't want to feel like that about you, Jarvis.
 
 "I'm sorry. I'm really sorry. Let's enjoy the rest of our time together. But let's not spoil it afterwards trying to make long distance work."
 
