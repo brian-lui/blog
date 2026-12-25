@@ -1103,7 +1103,7 @@ December 11 Afternoon
 - Olivia tells Jarvis, last night, I really wanted to call you. I didn't know what I wanted to say. I just wanted to hear your voice.
 - I didn't know what to do. My dad was online, so I called him. I told him about us. He asked me to describe you."
 - "What did you say?"
-- "I said, I stayed over one night, and he proudly informed me that he untucked the bedsheets so I would feel more comfortable."
+- "I said, I went back to his hotel one night, and he proudly informed me that he untucked the bedsheets so I would feel more comfortable."
 - You remember that.
 - "I asked him what he thinks. He just said, Olivia, do what feels right."
 - "He's from Leeds."
@@ -1112,7 +1112,7 @@ December 11 Afternoon
 - You nod again.
 - "Nevermind. It's, just, I've never heard him say anything like that before."
 - "I was going come and find you after the workshop."
-- "I was going to ask if it was too late to change my mind."
+- "I'm still scared this could [go south]. But... I was going to ask you if it was too late to change my mind."
 - You look into her eyes. You set down your Molly Tea Jasmine tea thingy. You start to lift your arms. Olivia throws herself at you.
 
 Bill:
