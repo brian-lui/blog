@@ -1077,33 +1077,43 @@ Guzman Y Gomez, [location]
 December 11 Afternoon
 - Go back to ICC. Go to Interpretability as a Science.
 - You see Olivia at a poster session, in a small group of around a half dozen people.
-- You catch her eye. She looks surprised at first, but then smiles. You point at your Garmin Fenix 8 and step aside
+- You catch her eye. She looks surprised at first, but then smiles. You wave, smile, and then step back
 - She finishes up her discussion and then comes over.
 - "Jarvis, I'm glad to see you. How are you?"
 - "I'm... good? I'd like to get something to drink, if you're free?"
 - "Of course. I'd like to, as well."
-- Walk out to [some boba tea thing]
-- Order drinks. Get them, then walk to Tumbalong Park. Sit down on the stone bench thing (re-use the previous description). Both facing the playground slide thing, sitting side by side.
+- Walk out to Molly Tea. Walk slightly further apart, not holding hands, although you're gradually walking a bit closer as you get there. You order at the touchscreen, their standard jasmine tea drink.
+- You turn to Olivia, without saying anything. "I'll have the same as you, Jarvis." You add one more.
+- Brief wait, standing politely. Get them, then walk to Tumbalong Park. Sit down on the stone bench thing (re-use the previous description). Both facing the playground slide thing, sitting side by side.
 - You get ready to tell her. You turn to her. Show: Olivia wants to say something.
 - Show: But she sees your face. She softens.
-- "Jarvis, you seem to have something on your mind. I do, too. I'd like to hear your thoughts first. If you'd like that."
-- You can do that.
-- "I've been thinking about what you said, Olivia. How long-distance is [too hard/re-use previous description].
+- "Jarvis, you can go first."
+- You nod. "I've been thinking about what you said, Olivia. How long-distance is [too hard/re-use previous description].
 - She's turned completely to face you, looking right at you with her big brown eyes. Show: totally listening
-- You [take a breath and continue.] "I agree totally with your logic. I love that you're so logical. I can't find any flaw in your reasoning."
+- You [take a breath and continue.] "I think you're right. I can see how it could really kill the vibe."
 - Show: Olivia reaction
-- You sit up straight, still maintaining eye contact. "But I still can't accept it."
+- You sit up straight, still maintaining eye contact. "But I still want to try."
 - Show: Olivia reaction. "What do you mean?"
-- "It might not work. It probably won't work. But I'd rather try, if you would too. I don't care if it gets messy. I'd accept that. I might regret it, [at the end]. But I wouldn't regret trying."
-- Show: Olivia reaction. She sits back, [her back curved], and turns away from you.
-- You've said your piece, so you wait for her.
-- A long while later - or it feels like that - she turns to face you again. Tears streak her cheeks.
+- "It might not work. It could get messy. Steve told me this morning that we're saving thirty-five percent on inference costs for routine supply-chain tool calls. I wanted to tell you so bad. I want that."
+- "I'd rather try, if you would too. I wouldn't regret trying."
+- Olivia sits back and turns away from you.
+- [Time passing beat, e.g. child climbs the rope to the swing, then slides down, wood chips spraying]
+- She turns to face you again. Tears streak her cheeks. Show: emotionally overwhelmed.
 
-- Olivia tells Jarvis, I didn't ask my mates about us. I told my dad everything. He just listened and asked me to describe you. I described you. I asked him what he thinks. He just said, Olivia, follow your heart. New paragraph/she pauses. He's from Leeds.
+- Olivia tells Jarvis, last night, I really wanted to call you. I didn't know what I wanted to say. I just wanted to hear your voice.
+- I didn't know what to do. My dad was online, so I called him. I told him about us. He asked me to describe you."
+- "What did you say?"
+- "I said, I stayed over one night, and he proudly informed me that he untucked the bedsheets so I would feel more comfortable."
+- You remember that.
+- "I asked him what he thinks. He just said, Olivia, follow your heart. New paragraph/she pauses. He's from Leeds.
 - ... Yorkshire. Leeds. Nevermind. It's, just, rare to hear that from him.
+- "I was going come and find you after the workshop."
+- "I was going to ask if it was too late to change my mind."
+- You look into her eyes. You set down your Molly Tea Jasmine tea thingy. You start to lift your arms. Olivia throws herself at you.
 
 Bill:
 [
+Molly Tea, [...]
 Fancy boba tea orders
 ]
 ***
