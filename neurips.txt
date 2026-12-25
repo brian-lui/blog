@@ -1088,12 +1088,12 @@ December 11 Afternoon
 - You get ready to tell her. You turn to her. Show: Olivia wants to say something.
 - Show: But she sees your face. She softens.
 - "Jarvis, you can go first."
-- You nod. "I've been thinking about what you said, Olivia. How long-distance is [too hard/re-use previous description].
+- You nod. "I've been thinking about what you said last night. How one day, I'll cancel a call, and you'll be relieved."
 - She's turned completely to face you, looking right at you with her big brown eyes. Show: totally listening
-- You [take a breath and continue.] "I think you're right. I can see how it could really kill the vibe."
+- You take a breath. "I think you're right."
 - Show: Olivia reaction
 - You sit up straight, still maintaining eye contact. "But I still want to try."
-- Show: Olivia reaction. "What do you mean?"
+- Show: Olivia reaction. "Even though...?"
 - "It might not work. It could get messy. Steve told me this morning that we're saving thirty-five percent on inference costs for routine supply-chain tool calls. I wanted to tell you so bad. I want that."
 - "I'd rather try, if you would too. I wouldn't regret trying."
 - Olivia sits back and turns away from you.
@@ -1105,8 +1105,12 @@ December 11 Afternoon
 - "What did you say?"
 - "I said, I stayed over one night, and he proudly informed me that he untucked the bedsheets so I would feel more comfortable."
 - You remember that.
-- "I asked him what he thinks. He just said, Olivia, follow your heart. New paragraph/she pauses. He's from Leeds.
-- ... Yorkshire. Leeds. Nevermind. It's, just, rare to hear that from him.
+- "I asked him what he thinks. He just said, Olivia, do what feels right."
+- "He's from Leeds."
+- You nod.
+- "Yorkshire. Leeds."
+- You nod again.
+- "Nevermind. It's, just, I've never heard him say anything like that before."
 - "I was going come and find you after the workshop."
 - "I was going to ask if it was too late to change my mind."
 - You look into her eyes. You set down your Molly Tea Jasmine tea thingy. You start to lift your arms. Olivia throws herself at you.
