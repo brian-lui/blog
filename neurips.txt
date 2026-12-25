@@ -1094,10 +1094,11 @@ December 11 Afternoon
 - Show: Olivia reaction
 - You sit up straight, still maintaining eye contact. "But I still want to try."
 - Show: Olivia reaction. "Even though...?"
-- "It might not work. It could get messy. Steve told me this morning that we're saving thirty-five percent on inference costs for routine supply-chain tool calls. I wanted to tell you so bad. I want that."
+- "It might not work. It could get messy. Steve told me this morning that we're saving thirty-five percent on inference costs for routine supply-chain tool calls. I wanted to tell you so bad."
+- "I want to feel that."
 - "I'd rather try, if you would too. I wouldn't regret trying."
 - Olivia sits back and turns away from you.
-- [Time passing beat, e.g. child climbs the rope to the swing, then slides down, wood chips spraying]
+- A child climbs the rope and waits at the top of the giant slide. His friend clambers up and sits next to him. They look at each other, then slide down the metal together, laughing as they kick up a spray of wood chips.
 - She turns to face you again. Tears streak her cheeks. Show: emotionally overwhelmed.
 
 - Olivia tells Jarvis, last night, I really wanted to call you. I didn't know what I wanted to say. I just wanted to hear your voice.
@@ -1110,10 +1111,10 @@ December 11 Afternoon
 - You nod.
 - "Yorkshire. Leeds."
 - You nod again.
-- "Nevermind. It's, just, I've never heard him say anything like that before."
+- She laughs. "Nevermind... it's, just, I've never heard him say anything like that before."
 - "I was going come and find you after the workshop."
 - "I'm still scared this could [go south]. But... I was going to ask you if it was too late to change my mind."
-- You look into her eyes. You set down your Molly Tea Jasmine tea thingy. You start to lift your arms. Olivia throws herself at you.
+- You look into her eyes. You set down your Molly Tea Jasmine tea thingy, and she does too. You start to lift your arms. Olivia throws herself at you.
 
 Bill:
 [
