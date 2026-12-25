@@ -1075,13 +1075,37 @@ Guzman Y Gomez, [location]
 ***
 
 December 11 Afternoon
+- Go back to ICC. Go to Interpretability as a Science.
+- You see Olivia at a poster session, in a small group of around a half dozen people.
+- You catch her eye. She looks surprised at first, but then smiles. You point at your Garmin Fenix 8 and step aside
+- She finishes up her discussion and then comes over.
+- "Jarvis, I'm glad to see you. How are you?"
+- "I'm... good? I'd like to get something to drink, if you're free?"
+- "Of course. I'd like to, as well."
+- Walk out to [some boba tea thing]
+- Order drinks. Get them, then walk to Tumbalong Park. Sit down on the stone bench thing (re-use the previous description). Both facing the playground slide thing, sitting side by side.
+- You get ready to tell her. You turn to her. Show: Olivia wants to say something.
+- Show: But she sees your face. She softens.
+- "Jarvis, you seem to have something on your mind. I do, too. I'd like to hear your thoughts first. If you'd like that."
+- You can do that.
+- "I've been thinking about what you said, Olivia. How long-distance is [too hard/re-use previous description].
+- She's turned completely to face you, looking right at you with her big brown eyes. Show: totally listening
+- You [take a breath and continue.] "I agree totally with your logic. I love that you're so logical. I can't find any flaw in your reasoning."
+- Show: Olivia reaction
+- You sit up straight, still maintaining eye contact. "But I still can't accept it."
+- Show: Olivia reaction. "What do you mean?"
+- "It might not work. It probably won't work. But I'd rather try, if you would too. I don't care if it gets messy. I'd accept that. I might regret it, [at the end]. But I wouldn't regret trying."
+- Show: Olivia reaction. She sits back, [her back curved], and turns away from you.
+- You've said your piece, so you wait for her.
+- A long while later - or it feels like that - she turns to face you again. Tears streak her cheeks.
 
-- You're summoning your courage to tell her what you think.
-- Olivia wants to say something. But she sees your face. She tells you to say what's on your mind.
-- Jarvis tells Olivia, he's been thinking about it. Agrees with her logic. Can't find any flaw in it. But he can't accept it. Olivia: why not? Jarvis: I'd rather try, if you would too. I don't care if it gets messy. I'd take that. I might regret it. But I wouldn't regret trying.
 - Olivia tells Jarvis, I didn't ask my mates about us. I told my dad everything. He just listened and asked me to describe you. I described you. I asked him what he thinks. He just said, Olivia, follow your heart. New paragraph/she pauses. He's from Leeds.
 - ... Yorkshire. Leeds. Nevermind. It's, just, rare to hear that from him.
 
+Bill:
+[
+Fancy boba tea orders
+]
 ***
 
 
