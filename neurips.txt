@@ -1023,24 +1023,55 @@ Note: I can't watch this any more.
 
 December 11 Lunch
 
-- The guidebook sends a notification to Jarvis's phone. Jarvis thinks, I didn't even know it could do that. They're adding way too much stuff to JavaScript. He opens the notification. It just says:
+You wake up all of a sudden as your phone [rings like a siren]. It keeps [ringing.] You reach over and look at the notification:
+
 	NEURIPS SYDNEY: A SUGGESTED 7-DAY ITINERARY
-	"IF YOU MESS THIS UP, I WILL KICK YOUR ASS. GET IT TOGETHER."
+	"IF YOU MESS THIS UP, I WILL KICK YOUR ARSE. GET IT TOGETHER."
 	[OK]
-- Jarvis clicks OK to dismiss the message. Wait, what does that mean? If *I* mess this up? She's the one ending it!
-- Haven't even thought of what to do for lunch. Consult guidebook
-- Guidebook shows a spinning pleading-face as the loading emoji
-- Even the guidebooks' abandoned me, Jarvis thinks.
-- Close the guidebook. 
-- Hmm. Okay, I'll just have anything.
-- Wanders around, goes into a GYG
-- Orders a burrito. Sits down. Takes a bite. What is this crap?
-- Thinks more about it. He didn't push back. Did I tell her what I want?
-- Eats more of the burrito. Replaying, thinking. Doesn't even notice the taste.
-- No, I didn't tell her what I want.
-- Finish the burrito. Notice that it's not very good.
-- I should tell her what I want. She would want to know.
-- Bill: Guzman Y Gomez, location. Items: pleading-face
+
+Ugh. They're adding way too much stuff to JavaScript. You click "OK" to dismiss it, and the [siren stops].
+
+Wait, what does the stupid guidebook even know? If *I* mess this up? *She's* the one ending things!
+
+You still need to have lunch, so you open the guidebook again.
+
+Nothing. All it shows is a loading screen. The loading screen is just a spinning 🥺 emoji.
+
+Even the guidebook's abandoned you. Fine. You'll just grab the first thing you see.
+
+You wander around the tall buildings until you're outside a Mexican restaurant of some sort. You go inside the Guzman y Gomez and order a burrito.
+
+You sit down and take a bite. What is this crap? Who eats this?
+
+You can't believe you went halfway around the world to eat a burrito. Why would you be so stupid? You smack your forehead. You take another bite, [show: angrily], and last night comes crashing back. But now you're angry/fired up and [grab onto it].
+
+You've eaten a third of the burrito. You replay what happened last night:
+
+"Olivia, is this what you want?"
+
+"It's the sensible thing to do."
+
+"Okay, then."
+
+You scream in your mind. Argh!
+
+You bite off a huge chunk of burrito, the pasty tortilla clogging your mouth, the soggy beans, the mushy rice, wilted lettuce, tough chicken, whatever cheese it is and the sour cream and the sauce, all of it stuffed into your mouth. You can barely chew it.
+
+"Is this what you want?" You asked her that. But you didn't tell Olivia what you wanted.
+
+You force down the giant mouthful and take more bites, your jaw aching as it works, until only the [nub] is left. Now you're just holding the remains of a sour-cream soaked tortilla in your hands. You [dash it onto the table].
+
+You should tell her what you want. She would want to know.
+
+"At Guzman y Gomez, our passion is creating delicious 100% clean Mexican food using only the best ingredients," you inform the burrito corpse. You're not sure why you did that.
+
+Bill:
+[
+Guzman Y Gomez, [location]
+[Burrito], $___
+🥺
+]
+
 ***
 
 December 11 Afternoon
