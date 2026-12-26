@@ -1162,16 +1162,20 @@ Premium jasmine milk tea x2, $15.80
 
 December 12 — Departure
 
-- Wake up scene.
+- Wake up to the alarm. Olivia left to pack last night.
 - Wheel luggage to Hyatt, where Olivia's already waiting.
 - Share an Uber
 - Jarvis asks Olivia about yesterday's workshop.
 - Olivia enthusiastically infodumps to Jarvis about feature absorption
 - Jarvis listens, uncomprehending, but intently paying attention and fascinated
 - He asks one question. Olivia answers happily
-- Arrive. Get a Mad Mex burrito before the departure gate.
+- Arrive. Get a Mad Mex burrito before immigration.
 - Clear immigration together
-- Get a coffee together
+- Olivia takes Jarvis to the SilverKris lounge
+- "I'm flying United, though."
+- "It's Star Alliance." She takes you to the receptionist they're checking in, and prompts him to show his boarding pass
+- Get some coffee. "I'll get some flat whites. Food?"
+- "Nah, this burrito should be good."
 - "So. How are we going to make this work?"
 - "Well, I was thinking I could come to London."
 - "You can stay with me. When?"
@@ -1179,11 +1183,18 @@ December 12 — Departure
 - "Early January?"
 - You take out your phone and check your calendar. You swipe past the [...] January 4-11. London. Save.
 - Your flight leaves half an hour before hers. She's at your gate. Experienced travellers know there's no poinjt boarding early. The queue thins. It's Final Call. Now it's Seriously Final Call.
-- Olivia hugs you.
+- Olivia hugs you. A quick kiss.
 - "See you in January."
 - "See you in January."
 
+Bill:
+[
+Mad Mex, [...]
+Burrito x2, $____
 
+SilverKris lounge, [...]
+Coffee x2, complimentary
+]
 Note: - Jarvis: United UA870, 11:50am.
 - Olivia: Singapore Airlines SQ232, 12:15pm.
 
