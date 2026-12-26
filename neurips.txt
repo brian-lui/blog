@@ -1169,29 +1169,27 @@ December 12 — Departure
 - Olivia enthusiastically infodumps to Jarvis about feature absorption
 - Jarvis listens, uncomprehending, but intently paying attention and fascinated
 - He asks one question. Olivia answers happily
-- Arrive. Get a Mad Mex burrito before immigration.
-- Clear immigration together
+- Arrive. Clear immigration together
 - Olivia takes Jarvis to the SilverKris lounge
-- "I'm flying United, though."
+- "Isn't that for Singapore Airlines? I'm flying United."
 - "It's Star Alliance." She takes you to the receptionist they're checking in, and prompts him to show his boarding pass
-- Get some coffee. "I'll get some flat whites. Food?"
-- "Nah, this burrito should be good."
+- "Flat whites?"
+- "Sure."
+- "Look after our luggage, I'll be right back." Olivia returns with two flat whites and a plate of eggs, sausages, dim sum, croissants, cut fruit, and potatoes.
+- Drink and eat it. It tastes good.
 - "So. How are we going to make this work?"
 - "Well, I was thinking I could come to London."
 - "You can stay with me. When?"
 - "January?"
 - "Early January?"
 - You take out your phone and check your calendar. You swipe past the [...] January 4-11. London. Save.
-- Your flight leaves half an hour before hers. She's at your gate. Experienced travellers know there's no poinjt boarding early. The queue thins. It's Final Call. Now it's Seriously Final Call.
-- Olivia hugs you. A quick kiss.
+- Your flight leaves half an hour before hers. She's at your gate. Experienced travellers know there's no point boarding early. The queue thins. It's Final Call. Now it's Seriously Final Call.
+- Olivia hugs you. A quick kiss. Her flight is boarding as well.
 - "See you in January."
 - "See you in January."
 
 Bill:
 [
-Mad Mex, [...]
-Burrito x2, $____
-
 SilverKris lounge, [...]
 Coffee x2, complimentary
 ]
