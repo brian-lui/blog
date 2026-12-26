@@ -1075,51 +1075,85 @@ Regular grilled chicken burrito, $14.70
 ***
 
 December 11 Afternoon
-- Go back to ICC. Go to Interpretability as a Science.
-- You see Olivia at a poster session, in a small group of around a half dozen people.
-- You catch her eye. She looks surprised at first, but then smiles. You wave, smile, and then step back
-- She finishes up her discussion and then comes over.
-- "Jarvis, I'm glad to see you. How are you?"
-- "I'm... good? I'd like to get something to drink, if you're free?"
-- "Of course. I'd like to, as well."
-- Walk out to Molly Tea. Walk slightly further apart, not holding hands, although you're gradually walking a bit closer as you get there. You order at the touchscreen, their standard jasmine tea drink.
-- You turn to Olivia, without saying anything. "I'll have the same as you, Jarvis." You add one more.
-- Brief wait, standing politely. Get them, then walk to Tumbalong Park. Sit down on the stone bench thing (re-use the previous description). Both facing the playground slide thing, sitting side by side.
-- You get ready to tell her. You turn to her. Show: Olivia wants to say something.
-- Show: But she sees your face. She softens.
-- "Jarvis, you can go first."
-- You nod. "I've been thinking about what you said last night. How one day, I'll cancel a call, and you'll be relieved."
-- She's turned completely to face you, looking right at you with her big brown eyes. Show: totally listening
-- You take a breath. "I think you're right."
-- Show: Olivia reaction
-- You sit up straight, still maintaining eye contact. "But I still want to try."
-- Show: Olivia reaction. "Even though...?"
-- "It might not work. It could get messy. Steve told me this morning that we're saving thirty-five percent on inference costs for routine supply-chain tool calls. I wanted to tell you so bad."
-- "I'd rather try, if you would too. I wouldn't regret trying."
-- Olivia sits back and turns away from you.
-- A child climbs the rope and waits at the top of the giant slide. Another one clambers up beside him. They slide down together, kicking up a spray of woodchips.
-- She turns to face you again. Tears streak her cheeks. Show: emotionally overwhelmed.
 
-- Olivia tells Jarvis, last night, I really wanted to call you. I didn't know what I wanted to say. I just wanted to hear your voice.
-- I didn't know what to do. My dad was online, so I called him. I told him about us. He asked me to describe you."
-- "What did you say?"
-- "I said, I went back to his hotel room one night, and he proudly informed me that he untucked the bedsheets so I would feel more comfortable."
-- You remember that.
-- "I asked him what he thinks. He just said, Olivia, follow your heart."
-- "He's from Leeds."
-- You nod.
-- "Yorkshire. Leeds."
-- You nod again.
-- She laughs. "Nevermind... it's, just, I've never heard him say anything like that before."
-- "I was going come and find you after the workshop."
-- "I'm still scared this could [go south]. But... I was going to ask you if it was too late to change my mind."
-- You look into her eyes. You set down your Molly Tea Jasmine tea thingy, and she does too. You start to lift your arms. Olivia throws herself at you.
+You stride into NeurIPS and make your way to Interpretability as a Science: Toward Rigorous Foundations for Understanding LLMs. That's the workshop Olivia will be attending.
+
+She's at a poster session with a small group of a half-dozen people. You stand a few metres away and catch her eye. [Show: she looks surprised], but then she smiles at you. You wave, smile, and then step away, [standing with your back to a pillar].
+
+Olivia comes over to you soon after. She stands in front of you, close.
+
+"I'm glad to see you, Jarvis. How are you?"
+
+"I'm... good? I'd like to get something to drink, if you're free?"
+
+"Of course. I'd like to, as well."
+
+"Let's go to Molly Tea."
+
+You walk outside, staying [a bit apart], not holding hands. As the minutes pass, [you're coming a bit closer together]. You tap on the touchscreen menu and order the standard jasmine tea drink.
+
+You turn to Olivia. I'll have the same as you," she says. You add one more and tap your card to the payment terminal.
+
+It's just a three minute wait, and both of you stand there, politely, [no words exchanged]. Your drinks arrive on the counter. You take them, then walk to Tumbalong Park.
+
+You [sit down on the stone bench thing (re-use the previous description)]. You're sitting side by side, facing the giant slide.
+
+It's time to say your piece, and you turn to Olivia. At the same moment, she's turned her head, too, [show: ready to say something]. She sees your face and [she softens.]
+
+"Jarvis, you can go first."
+
+You nod. "I've been thinking about what you said last night. How one day, I'll cancel a call, and you'll be relieved."
+
+She's turned completely to face you, looking right at you with her big brown eyes, [show: totally listening].
+
+You take a breath, let it out. "I think you're right."
+
+She doesn't move.
+
+You sit up straight, still maintaining eye contact. "But I still want to try."
+
+She [seems to move imperceptibly, in slow motion.] Then she says, "Even though..."
+
+"Even though it might not work. Even though it could get messy. Steve told me this morning that we're saving thirty-five percent on inference costs for routine supply-chain tool calls."
+
+You place a hand on her shoulder. "I wanted to tell you so bad. I'd rather try, if you would too. I wouldn't regret trying."
+
+She sits back and turns away from you. At the giant slide, a child climbs the rope and waits at the top. Another one clambers up beside him, and slides down first. The child at the top waits a bit more, then slides down as well, kicking up a spray of woodchips.
+
+Olivia turns to face you again. Tears streak her cheeks.
+
+"Last night, I really wanted to call you. I didn't know what I wanted to say. I just wanted to hear your voice."
+
+A [smile flashes across her face and vanishes]. "I didn't know what to do. My dad was online, so I called him. I told him about us. He asked me to describe you."
+
+"What did you say?"
+
+"I said, I went back to his hotel room one night. He proudly informed me that he untucked the bedsheets so I would feel more comfortable."
+
+She remembered that.
+
+"I asked my dad what I should do. He said, Olivia, follow your heart."
+
+She [places her free hand on your elbow.] "He's from Leeds."
+
+You nod.
+
+"Yorkshire. Leeds."
+
+You nod again.
+
+"Nevermind... it's, just, I've never heard him say anything like that before."
+
+She laughs, and blinks the tears away. "I was going come and find you after the workshop. I'm still scared this could [go south]. But... I was going to ask you if it's too late to change my mind."
+
+You look into her eyes. You set down your premium jasmine milk tea, and she does too. You start to lift your arms. Olivia throws herself at you.
 
 Bill:
 [
-Molly Tea, [...]
-Fancy boba tea orders
+Molly Tea, Shop 5/78-86 Harbour Street, Haymarket NSW 2000
+Premium jasmine milk tea x2, $15.80
 ]
+
 ***
 
 December 12 Breakfast
