@@ -1114,7 +1114,7 @@ You take a breath, let it out. "I think you're right."
 
 She doesn't move.
 
-You sit up straight, still maintaining eye contact. "But I still want to try."
+You sit up straight. "But I still want to try."
 
 Her lips part. "Even though..."
 
@@ -1160,18 +1160,33 @@ Premium jasmine milk tea x2, $15.80
 
 ***
 
-December 12 Breakfast
+December 12 — Departure
+
+- Wake up scene.
+- Wheel luggage to Hyatt, where Olivia's already waiting.
+- Share an Uber
+- Jarvis asks Olivia about yesterday's workshop.
+- Olivia enthusiastically infodumps to Jarvis about feature absorption
+- Jarvis listens, uncomprehending, but intently paying attention and fascinated
+- He asks one question. Olivia answers happily
+- Arrive. Get a Mad Mex burrito before the departure gate.
+- Clear immigration together
+- Get a coffee together
+- "So. How are we going to make this work?"
+- "Well, I was thinking I could come to London."
+- "You can stay with me. When?"
+- "January?"
+- "Early January?"
+- You take out your phone and check your calendar. You swipe past the [...] January 4-11. London. Save.
+- Your flight leaves half an hour before hers. She's at your gate. Experienced travellers know there's no poinjt boarding early. The queue thins. It's Final Call. Now it's Seriously Final Call.
+- Olivia hugs you.
+- "See you in January."
+- "See you in January."
 
 
+Note: - Jarvis: United UA870, 11:50am.
+- Olivia: Singapore Airlines SQ232, 12:15pm.
 
-Reminders of SF/London: e.g. a London-time or SF-time video call, an old browser tab showing SF weather, click next week of Google Calendar, 24-hour check-in reminders
-
-
-
-
-
-On Dec 11, she attends a workshop: Interpretability as a Science: Toward Rigorous Foundations for Understanding LLMs. She'd drop in and out, but definitely be there for the posters and breakout sessions. A few hundred people, spicy questions, more informal. The bubble is popping.
-Take it easy on Dec 12
 
 
 
