@@ -1074,11 +1074,11 @@ Regular grilled chicken burrito, $14.70
 
 ***
 
-December 11 Afternoon
+December 11 — Afternoon
 
 You stride into NeurIPS and make your way to Interpretability as a Science: Toward Rigorous Foundations for Understanding LLMs. That's the workshop Olivia will be attending.
 
-She's at a poster session with a small group of a half-dozen people. You stand a few metres away and catch her eye. [Show: she looks surprised], but then she smiles at you. You wave, smile, and then step away, [standing with your back to a pillar].
+She's at a poster session with a small group of a half-dozen people. You stand a few metres away and catch her eye. She blinks, but then smiles at you. You wave, smile, and then retreat to a nearby pillar.
 
 Olivia comes over to you soon after. She stands in front of you, close.
 
@@ -1090,21 +1090,23 @@ Olivia comes over to you soon after. She stands in front of you, close.
 
 "Let's go to Molly Tea."
 
-You walk outside, staying [a bit apart], not holding hands. As the minutes pass, [you're coming a bit closer together]. You tap on the touchscreen menu and order the standard jasmine tea drink.
+You walk outside, a half-metre gap between you. The minutes pass, and as you near the shop, your shoulders are almost [touching]. You tap on the touchscreen menu and order the standard jasmine tea drink.
 
-You turn to Olivia. I'll have the same as you," she says. You add one more and tap your card to the payment terminal.
+You turn to Olivia. "I'll have the same as you," she says. You add one more and tap your card to the payment terminal.
 
-It's just a three minute wait, and both of you stand there, politely, [no words exchanged]. Your drinks arrive on the counter. You take them, then walk to Tumbalong Park.
+It's just a three-minute wait, and both of you stand there politely as the tea machines steam and hiss. Your drinks arrive on the counter. You take them, then walk to Tumbalong Park.
 
-You [sit down on the stone bench thing (re-use the previous description)]. You're sitting side by side, facing the giant slide.
+You sit down side by side on the curved concrete benches outside Harry's. In the distance, water splashes.
 
-It's time to say your piece, and you turn to Olivia. At the same moment, she's turned her head, too, [show: ready to say something]. She sees your face and [she softens.]
+It's time to say your piece, and you turn to Olivia.
 
-"Jarvis, you can go first."
+"Jarvis, I —"
+
+She stops. "You go first."
 
 You nod. "I've been thinking about what you said last night. How one day, I'll cancel a call, and you'll be relieved."
 
-She's turned completely to face you, looking right at you with her big brown eyes, [show: totally listening].
+She's turned completely to face you, looking right at you with her big brown eyes.
 
 You take a breath, let it out. "I think you're right."
 
@@ -1112,7 +1114,7 @@ She doesn't move.
 
 You sit up straight, still maintaining eye contact. "But I still want to try."
 
-She [seems to move imperceptibly, in slow motion.] Then she says, "Even though..."
+Her lips part. "Even though..."
 
 "Even though it might not work. Even though it could get messy. Steve told me this morning that we're saving thirty-five percent on inference costs for routine supply-chain tool calls."
 
@@ -1124,7 +1126,7 @@ Olivia turns to face you again. Tears streak her cheeks.
 
 "Last night, I really wanted to call you. I didn't know what I wanted to say. I just wanted to hear your voice."
 
-A [smile flashes across her face and vanishes]. "I didn't know what to do. My dad was online, so I called him. I told him about us. He asked me to describe you."
+She smiles, for a moment. "I didn't know what to do. My dad was online, so I called him. I told him about us. He asked me to describe you."
 
 "What did you say?"
 
@@ -1134,7 +1136,7 @@ She remembered that.
 
 "I asked my dad what I should do. He said, Olivia, follow your heart."
 
-She [places her free hand on your elbow.] "He's from Leeds."
+She grips your forearm with her free hand. "He's from Leeds."
 
 You nod.
 
@@ -1142,9 +1144,9 @@ You nod.
 
 You nod again.
 
-"Nevermind... it's, just, I've never heard him say anything like that before."
+"Never mind... it's, just, I've never heard him say anything like that before."
 
-She laughs, and blinks the tears away. "I was going come and find you after the workshop. I'm still scared this could [go south]. But... I was going to ask you if it's too late to change my mind."
+She laughs, and blinks the tears away. "I was going to come and find you after the workshop. I'm still scared I will feel like that, one day. But... I was going to ask you if it's too late to change my mind."
 
 You look into her eyes. You set down your premium jasmine milk tea, and she does too. You start to lift your arms. Olivia throws herself at you.
 
