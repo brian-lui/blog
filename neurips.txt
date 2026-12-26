@@ -1088,9 +1088,11 @@ Olivia comes over to you soon after. She stands in front of you, close.
 
 "Of course. I'd like to, as well."
 
-"Let's go to Molly Tea."
+"Want to grab Molly Tea?"
 
-You walk outside, a half-metre gap between you. The minutes pass, and as you near the shop, your shoulders are almost [touching]. You tap on the touchscreen menu and order the standard jasmine tea drink.
+"That sounds good."
+
+You walk outside, a half-metre gap between you. The minutes pass, and as you near the shop, your shoulders are almost touching. You tap on the touchscreen menu and order the jasmine milk tea.
 
 You turn to Olivia. "I'll have the same as you," she says. You add one more and tap your card to the payment terminal.
 
@@ -1148,7 +1150,7 @@ You nod again.
 
 She laughs, and blinks the tears away. "I was going to come and find you after the workshop. I'm still scared I will feel like that, one day. But... I was going to ask you if it's too late to change my mind."
 
-You look into her eyes. You set down your premium jasmine milk tea, and she does too. You start to lift your arms. Olivia throws herself at you.
+You look into her eyes. You set down your drink, and she does too. You start to lift your arms. Olivia throws herself at you.
 
 Bill:
 [
