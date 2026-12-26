@@ -1078,7 +1078,7 @@ December 11 — Afternoon
 
 You stride into NeurIPS and make your way to Interpretability as a Science: Toward Rigorous Foundations for Understanding LLMs. That's the workshop Olivia will be attending.
 
-She's at a poster session with a small group of a half-dozen people. You stand a few metres away and catch her eye. She blinks, but then smiles at you. You wave, smile, and then retreat to a nearby pillar.
+She's at a poster session with half a dozen people. You stand a few metres away and catch her eye. She blinks, but then smiles at you. You wave, smile, and then retreat to a nearby pillar.
 
 Olivia comes over to you soon after. She stands in front of you, close.
 
@@ -1118,11 +1118,11 @@ You sit up straight, still maintaining eye contact. "But I still want to try."
 
 Her lips part. "Even though..."
 
-"Even though it might not work. Even though it could get messy. Steve told me this morning that we're saving thirty-five percent on inference costs for routine supply-chain tool calls."
+"Even though it might not work. Even though it could get messy. This morning, Steve told me that we're saving thirty-five percent on inference costs for routine supply-chain tool calls."
 
 You place a hand on her shoulder. "I wanted to tell you so bad."
 
-She sits back and turns away from you. At the giant slide, a child climbs the rope and waits at the top. Another one clambers up beside him, and slides down first. The child at the top waits a bit more, then slides down as well, kicking up a spray of woodchips.
+She sits back and turns away from you, and your hand slips off. At the giant slide, a child climbs the rope and waits at the top. Another one clambers up beside him, and slides down first. The child at the top waits a bit more, then slides down as well, kicking up a spray of woodchips.
 
 Olivia turns to face you again. Tears streak her cheeks.
 
