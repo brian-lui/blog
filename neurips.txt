@@ -1168,13 +1168,13 @@ You skip the potatoes and trundle along with your carry-on to the Hyatt. Olivia'
 
 As the car makes its way to the airport, you ask her about yesterday's workshop. "Tell me all about it! I'd love to hear you explain it to me."
 
-"Right. Gladly. So you've trained an SAE and [...] fires on words starting with the letter A. Now you have a 'starts with A' detector. But then you test it on 'apple', and it doesn't fire. Because the SAE also has [something for 'apple], and since we don't want it [activating on too many at once], it [combines the two of them to make fewer]. Right? Your [...] is actually full of gaps because of this."
+"Right. Gladly. So you've trained an SAE and you find a latent that fires on words starting with the letter A. Now you have a 'starts with A' detector. But then you test it on 'apple', and it doesn't fire. Because the SAE also has a separate latent just for 'apple', and since we don't want to have too many latents firing at once, the 'apple' latent absorbs the 'starts with A' latent. Right? Your 'starts with A' detector is actually full of gaps because of this."
 
 You... think you get it? Maybe. She's very good at explaining things.
 
-"At the workshop they were arguing about Matryoshka nested widths, that's when [...]"
+"At the workshop they were arguing about Matryoshka nested widths, that's when you train the SAE like those Russian dolls, with smaller sets of latents nested inside bigger ones, so every doll has to reconstruct the input independently. The smallest doll doesn't have room for the rarer latents like 'apple', so it has to learn 'starts with A' properly."
 
-You have [might be a too-simple question], but you want to know. So you ask, "[question that shows Jarvis has been paying attention]"
+You have a question that might be a bit dumb, but you want to know. So you ask, "What's the catch? If this technique fixes the problem, why wouldn't everyone already be using it?"
 
 "[Olivia answers, show that she is happy that Jarvis is listening]"
 
