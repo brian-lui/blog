@@ -1043,7 +1043,7 @@ You wander around the tall buildings until you're outside a cantina of some sort
 
 You sit down and take a bite. What is this crap? Who eats this?
 
-You can't believe you went halfway around the world to eat a burrito. Why would you be so stupid? You've already paid for the burrito, so you take another bite.
+You can't believe you went halfway around the world to eat a burrito. Why would you be so stupid? But you've already paid for the burrito, so you take another bite.
 
 "Olivia, is this what you want?"
 
@@ -1059,7 +1059,7 @@ You asked her, "Is this what you want?"
 
 But you never told Olivia what you wanted.
 
-You force down the giant mouthful and take more bites, your jaw aching as it works, until only the stump is left. Now you're just holding the remains of a sour-cream-soaked tortilla in your hands. You slap it onto your tray.
+You force down the giant mouthful and take more bites, your jaw aching as it works, until only the stump is left. Now you're just holding the remains of a sauce-soaked tortilla in your hands. You slap it onto your tray.
 
 You should tell her what you want. She would want to know.
 
@@ -1162,33 +1162,59 @@ Premium jasmine milk tea x2, $15.80
 
 December 12 — Departure
 
-- Wake up to the alarm. Olivia left to pack last night.
-- Wheel luggage to Hyatt, where Olivia's already waiting.
-- Share an Uber
-- Jarvis asks Olivia about yesterday's workshop.
-- Olivia enthusiastically infodumps to Jarvis about feature absorption
-- Jarvis listens, uncomprehending, but intently paying attention and fascinated
-- He asks one question. Olivia answers happily
-- Arrive. Clear immigration together
-- Olivia takes Jarvis to the SilverKris lounge
-- "Isn't that for Singapore Airlines? I'm flying United."
-- "It's Star Alliance." She takes you to the receptionist they're checking in, and prompts him to show his boarding pass
-- "Flat whites?"
-- "Sure."
-- "Look after our luggage, I'll be right back." Olivia returns with two flat whites and a plate of eggs, sausages, dim sum, croissants, cut fruit, and potatoes.
-- Drink and eat it. It tastes good.
-- "So. How are we going to make this work?"
-- "Well, I was thinking I could come to London."
-- "You can stay with me. When?"
-- "January?"
-- "Early January?"
-- You take out your phone and check your calendar. You swipe past the [...] January 4-11. London. Save.
-- Your flight leaves half an hour before hers. She's at your gate. Experienced travellers know there's no point boarding early. The queue thins. It's Final Call.
-- Olivia hugs you. You hug her tight. The woman at the boarding gate looks directly at you.
-- "Seriously Final Call for United flight UA870 to San Francisco," she says over the PA.
-- A quick kiss. Her flight is boarding as well.
-- "See you in January."
-- "See you in January."
+WEE-WOO-WEE-WOO-WOOOOOOP! You awake with a jolt, brush with your Sonicare DiamondClean 9000 Special Edition, change, and pack everything into your Aer Carry-On hard shell. Olivia left last night to pack as well.
+
+You skip the potatoes and trundle along with your carry-on to the Hyatt. Olivia's already waiting at the lobby. You hug each other and your Uber pulls up in a minute. 
+
+As the car makes its way to the airport, you ask her about yesterday's workshop. "Tell me all about it! I'd love to hear you explain it to me."
+
+"[Olivia enthusiastically infodumps to Jarvis about feature absorption]"
+
+Most of it [sails over your head], but you [try your best and get the basics]. One part [is unclear], so you ask, "[Question that shows Jarvis has been paying attention]"
+
+"[Olivia answers, show that she is happy that Jarvis is listening]"
+
+Soon the car arrives at the departure terminal. You clear immigration together. The main food area is teeming with people, [the McDonalds, KFC, sushi place all busy]. You look around for an empty seat, but Olivia takes your hand and leads you away.
+
+"A bit crowded here. Let's go to SilverKris."
+
+"Isn't that for Singapore Airlines? I'm flying United."
+
+"It's Star Alliance." You ride the escalator up. At the reception desk, she scans her boarding pass and nudges you to scan yours as well. You go inside.
+
+She gets a two-seater table by the window. "Flat whites?"
+
+"Sure!"
+
+"Look after our luggage, I'll be right back." You look around. Maybe two-thirds full, everyone on [laptops/notebooks]. There's a hot buffet, a barista station, and a corridor leading to showers and [restrooms]. Olivia returns with two flat whites and a plate of food: eggs, sausages, dim sum, croissants, cut fruit, and potatoes.
+
+You drink the coffee and eat the food. It tastes good.
+
+Olivia leans back and folds her hands in her lap. "So... how are we going to make this work?"
+
+"Well, I was thinking I could come to London."
+
+"You can stay with me. When?"
+
+"January?"
+
+"Early January?"
+
+You take out your phone and check your calendar. You swipe past the all-hands meetings, the Q1 roadmap, investor updates, the haircut in SoMa. You swipe past [Christmas in Arizona.] January 4 to January 11. London. Save.
+
+***
+
+Your flight leaves half an hour before hers. Olivia's waiting with you at your gate. People are lining up but you're not. You're sitting on the weirdly-angled seats by the gate. They make them like that so people don't sleep on them.
+
+The queue thins. You're still sitting there with Olivia — experienced travelers know that there's no point boarding early. The queue's gone. The overhead screen switches to Final Call. You stand up. Olivia hugs you. You hug her tight. You don't let go, and neither does she.
+
+The woman at the boarding gate looks directly at you. "Final call for United flight UA870 to San Francisco," she says over the PA. "Seriously final call."
+
+A quick kiss, and you release the hug. Her flight is boarding as well. You make your way to the counter.
+
+"See you in January."
+
+"See you in January."
 
 Bill:
 [
@@ -1204,7 +1230,7 @@ Note: - Jarvis: United UA870, 11:50am.
 
 
 
-Epilogue:
+Epilogue (third person):
 - Epilogue part 1: 9 months of back-and-forth flights proving it’s real
 - Epilogue part 2: Olivia—who is already feeling slightly restless in her London mech-interp bubble—transfers to an SF office. "See what the fuss is about". Reason: It’s a huge pay bump, great for her CV, and low-risk because she knows she can always move back to London in a couple of years.
 - Epilogue part 3: Olivia finds SF a bit too intense. She doesn't tell Jarvis directly. But Jarvis notices. He brings it up with her. Olivia says both have their plusses and minuses. Jarvis says, Olivia, you can tell me. Olivia says she does prefer London to SF. But that she prefers being in SF with him to being in London long-distance.
