@@ -1168,13 +1168,17 @@ You skip the potatoes and trundle along with your carry-on to the Hyatt. Olivia'
 
 As the car makes its way to the airport, you ask her about yesterday's workshop. "Tell me all about it! I'd love to hear you explain it to me."
 
-"[Olivia enthusiastically infodumps to Jarvis about feature absorption]"
+"Right. Gladly. So you've trained an SAE and [...] fires on words starting with the letter A. Now you have a 'starts with A' detector. But then you test it on 'apple', and it doesn't fire. Because the SAE also has [something for 'apple], and since we don't want it [activating on too many at once], it [combines the two of them to make fewer]. Right? Your [...] is actually full of gaps because of this."
 
-Most of it [sails over your head], but you [try your best and get the basics]. One part [is unclear], so you ask, "[Question that shows Jarvis has been paying attention]"
+You... think you get it? Maybe. She's very good at explaining things.
+
+"At the workshop they were arguing about Matryoshka nested widths, that's when [...]"
+
+You have [might be a too-simple question], but you want to know. So you ask, "[question that shows Jarvis has been paying attention]"
 
 "[Olivia answers, show that she is happy that Jarvis is listening]"
 
-Soon the car arrives at the departure terminal. You clear immigration together. The main food area is teeming with people, [the McDonalds, KFC, sushi place all busy]. You look around for an empty seat, but Olivia takes your hand and leads you away.
+Soon the car arrives at the departure terminal. You clear immigration together. The main food area is teeming with people. You look around for an empty seat, but Olivia takes your hand and leads you away.
 
 "A bit crowded here. Let's go to SilverKris."
 
@@ -1186,7 +1190,7 @@ She gets a two-seater table by the window. "Flat whites?"
 
 "Sure!"
 
-"Look after our luggage, I'll be right back." You look around. Maybe two-thirds full, everyone on [laptops/notebooks]. There's a hot buffet, a barista station, and a corridor leading to showers and [restrooms]. Olivia returns with two flat whites and a plate of food: eggs, sausages, dim sum, croissants, cut fruit, and potatoes.
+"Look after our luggage, I'll be right back." You look around. Maybe two-thirds full, everyone on MacBooks. There's a hot buffet, a barista station, and a corridor leading to showers and restrooms. Olivia returns with two flat whites and a plate of food: eggs, sausages, dim sum, croissants, cut fruit, and potatoes.
 
 You drink the coffee and eat the food. It tastes good.
 
@@ -1200,7 +1204,7 @@ Olivia leans back and folds her hands in her lap. "So... how are we going to mak
 
 "Early January?"
 
-You take out your phone and check your calendar. You swipe past the all-hands meetings, the Q1 roadmap, investor updates, the haircut in SoMa. You swipe past [Christmas in Arizona.] January 4 to January 11. London. Save.
+You take out your phone and check your calendar. You swipe past the all-hands meetings, the Q1 roadmap, investor updates, the haircut in SoMa. You swipe past a week in Arizona for Christmas. January 4 to January 11. London. Save.
 
 ***
 
@@ -1218,11 +1222,10 @@ A quick kiss, and you release the hug. Her flight is boarding as well. You make 
 
 Bill:
 [
-SilverKris lounge, [...]
+SilverKris lounge, Level 3, T1 International, Sydney Kingsford Smith Airport NSW 2020
 Coffee x2, complimentary
 ]
-Note: - Jarvis: United UA870, 11:50am.
-- Olivia: Singapore Airlines SQ232, 12:15pm.
+
 
 
 
