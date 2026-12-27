@@ -1162,7 +1162,7 @@ Premium jasmine milk tea x2, $15.80
 
 December 12 — Departure
 
-WEE-WOO-WEE-WOO-WOOOOOOP! You awake with a jolt, brush with your Sonicare DiamondClean 9000 Special Edition, change, and pack everything into your Aer Carry-On hard shell. Olivia left last night to pack as well.
+Beep-beep-beep! You awake with a jolt, brush with your Sonicare DiamondClean 9000 Special Edition, change, and pack everything into your Aer Carry-On hard shell. Olivia went back to the Hyatt last night to pack.
 
 You skip the potatoes and trundle along with your carry-on to the Hyatt. Olivia's already waiting at the lobby. You hug each other and your Uber pulls up in a minute. 
 
@@ -1176,9 +1176,13 @@ You... think you get it? Maybe. She's very good at explaining things.
 
 You have a question that might be a bit dumb, but you want to know. So you ask, "What's the catch? If this technique fixes the problem, why wouldn't everyone already be using it?"
 
-"[Olivia answers, show that she is happy that Jarvis is listening]"
+She beams and rests a hand on your knee. "That's basically what everyone was talking about. The training is slower, for one. And you lose a bit of accuracy, too, since the tiny inner dolls have to reconstruct the activation with very few latents."
 
-Soon the car arrives at the departure terminal. You clear immigration together. The main food area is teeming with people. You look around for an empty seat, but Olivia takes your hand and leads you away.
+"What do you think is best?"
+
+"Well, I say we just take the reconstruction hit. Alice and Bob say that too much gets shoved into the error term, and then your circuit analysis becomes unreliable, and..."
+
+You're sure that Olivia is right. Soon the car arrives at the departure terminal. You clear immigration together. The main food area is teeming with people. You look around for an empty seat, but Olivia takes your hand and leads you away.
 
 "A bit crowded here. Let's go to SilverKris."
 
@@ -1190,7 +1194,7 @@ She gets a two-seater table by the window. "Flat whites?"
 
 "Sure!"
 
-"Look after our luggage, I'll be right back." You look around. Maybe two-thirds full, everyone on MacBooks. There's a hot buffet, a barista station, and a corridor leading to showers and restrooms. Olivia returns with two flat whites and a plate of food: eggs, sausages, dim sum, croissants, cut fruit, and potatoes.
+"Look after our luggage, I'll be right back." You look around. Maybe two-thirds full, everyone on MacBooks. There's a hot buffet and a barista station. Olivia returns with two flat whites and a plate of food: eggs, sausages, dim sum, croissants, cut fruit, and potatoes.
 
 You drink the coffee and eat the food. It tastes good.
 
@@ -1212,9 +1216,9 @@ Your flight leaves half an hour before hers. Olivia's waiting with you at your g
 
 The queue thins. You're still sitting there with Olivia — experienced travelers know that there's no point boarding early. The queue's gone. The overhead screen switches to Final Call. You stand up. Olivia hugs you. You hug her tight. You don't let go, and neither does she.
 
-The woman at the boarding gate looks directly at you. "Final call for United flight UA870 to San Francisco," she says over the PA. "Seriously final call."
+The woman at the boarding gate looks directly at you. "Final call for United flight UA870 to San Francisco," she says over the PA.
 
-A quick kiss, and you release the hug. Her flight is boarding as well. You make your way to the counter.
+A quick kiss. Her flight's boarding as well. You make your way to the counter.
 
 "See you in January."
 
