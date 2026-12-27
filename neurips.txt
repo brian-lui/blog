@@ -1168,11 +1168,11 @@ You skip the potatoes and trundle along with your carry-on to the Hyatt. Olivia'
 
 As the car makes its way to the airport, you ask her about yesterday's workshop. "Tell me all about it! I'd love to hear you explain it to me."
 
-"Right. Gladly. So you've trained an SAE and you find a latent that fires on words starting with the letter A. Now you have a 'starts with A' detector. But then you test it on 'apple', and it doesn't fire. Because the SAE also has a separate latent just for 'apple', and since we don't want to have too many latents firing at once, the 'apple' latent absorbs the 'starts with A' latent. Right? Your 'starts with A' detector is actually full of gaps because of this."
+"Right. Gladly. So you've trained an SAE and you find a latent that fires on words starting with the letter A. But then you test it on 'apple', and it doesn't fire. Because the SAE also has a separate latent just for 'apple', and since we don't want to have too many latents firing at once, the 'apple' latent absorbs the 'starts with A' latent. Right? Your 'starts with A' detector is actually full of gaps because of this."
 
 You... think you get it? Maybe. She's very good at explaining things.
 
-"At the workshop they were arguing about Matryoshka nested widths, that's when you train the SAE like those Russian dolls, with smaller sets of latents nested inside bigger ones, so every doll has to reconstruct the input independently. The smallest doll doesn't have room for the rarer latents like 'apple', so it has to learn 'starts with A' properly."
+"At the workshop they were arguing about Matryoshka SAEs. Like those Russian dolls, with smaller sets of latents nested inside bigger ones. The smallest doll doesn't have room for the rarer latents like 'apple', so it has to learn 'starts with A' properly."
 
 You have a question that might be a bit dumb, but you want to know. So you ask, "What's the catch? If this technique fixes the problem, why wouldn't everyone already be using it?"
 
@@ -1218,7 +1218,7 @@ The queue thins. You're still sitting there with Olivia — experienced traveler
 
 The woman at the boarding gate looks directly at you. "Final call for United flight UA870 to San Francisco," she says over the PA.
 
-A quick kiss. Her flight's boarding as well. You make your way to the counter.
+A quick kiss. Her flight's boarding as well.
 
 "See you in January."
 
