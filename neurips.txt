@@ -1232,22 +1232,57 @@ Coffee x2, complimentary
 
 ***
 
-Epilogue
+January 2027
 
-(third-person)
-
-- 9 months of back-and-forth flights proving it’s real
-
-- Olivia—who is already feeling slightly restless in her London mech-interp bubble—transfers to an SF office. "See what the fuss is about". Reason: It’s a huge pay bump, great for her CV, and low-risk because she knows she can always move back to London in a couple of years.
-- Olivia finds SF a bit too intense. She doesn't tell Jarvis directly. But Jarvis notices. He brings it up with her. Olivia says both have their plusses and minuses. Jarvis says, Olivia, you can tell me. Olivia says she does prefer London to SF. But that she prefers being in SF with him to being in London long-distance.
+- Olivia waits for Jarvis at Heathrow. She's wearing her 'serious-wear' and is holding up a cardboard sign that says "MR. JARVIS"
+- They embrace and kiss.
+- Don't know what to say.
+- "Wow," Jarvis says.
+- "I'm really glad you came," Olivia says.
+- "Me too," Jarvis says.
+- Uber back to Olivia's place. A tall brick building.
+- Jarvis hauls his suitcase up the two flights of stairs, Olivia helps with his backpack.
+- Olivia opens the door. A blast of warm air. There's a brand-new pair of men's house slippers by the entrance.
 
 ***
-- The startup does well, raises a Series B.
-- Jarvis calls an informal meeting with Steve and Howard. He presents a huge pitch deck/presentation, saying that we're seeing a lot more potential in the European market. We should consider setting up a London office to manage the Europe business. We should look for someone with energy, agency, initiative to head it, let's search for a suitable candidate.
-- "Okay, Jarvis, we'll need to search hard for this person. Really need to rack our brains to think of someone."
-- Jarvis swallows. Steve and Howard look at each other. Then they burst into laughter at the same time.
-- Howard pats Jarvis on the shoulder. "We'll miss seeing you around the... San Fran... office."
+
+October 2027
+
+- They've made two flights each. All this flying is no good.
+- Sometimes cancel the daily call. But no change in the relationship.
+- Olivia is feeling restless in her London mech-interp bubble. She agentically plans for and gets an internal transfer to San Francisco. "I'd like to see what all the fuss is about."
+
+***
+
+February 2028
+
+- Olivia finds SF a bit too intense. She doesn't tell Jarvis, because she doesn't want him to feel guilty.
+- But Jarvis notices.
+- Jarvis brings it up with her.
+- Olivia says both have their plusses and minuses.
+- Jarvis says, Olivia, you can tell me.
+- Olivia says SF is a bit too much. Everyone's too intense.
+- Olivia says she does prefer London to SF. But that she prefers being in SF with him to being in London long-distance.
+- Jarvis nods and doesn't say anything.
+
+***
+
+August 2028
+
+- Jarvis's startup raised a Series B a month ago. Everyone's feeling great. 
+- Jarvis calls an informal meeting with Steve and Howard. He presents a huge pitch deck/presentation, saying that we're seeing a lot more potential in the European market, e.g. revenue from European customers growing from [X] to [Y]. We should consider setting up a London office to manage the Europe business.
+= Olivia said maybe 83 slides was too much, so you cut it down to 80.
+- Steve and Howard look at each other.
+- Jarvis says, we should look for someone with energy, agency, initiative to head it, let's see if we can find a suitable candidate.
+- Howard says, "Okay, Jarvis, we'll need to search hard for this person. Really need to rack our brains to think of someone."
+- Jarvis swallows.
+- Howard looks at Steve. Steve looks at Howard. Then both of them burst into laughter at the same time.
+- Howard rises from his seat and crosses to Jarvis and pats Jarvis on the shoulder. "We'll miss seeing you around the... San Fran... office."
 - Howard hugs Jarvis. Then Steve hugs Jarvis.
+
+***
+
+January 2029
 
 Bill:
 [
