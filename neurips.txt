@@ -1116,7 +1116,7 @@ She doesn't move.
 
 You sit up straight. "But I still want to try."
 
-Her lips part. "Even though..."
+"Even though..."
 
 "Even though it might not work. Even though it could get messy. This morning, Steve told me that we're saving thirty-five percent on inference costs for routine supply-chain tool calls."
 
@@ -1256,9 +1256,9 @@ Olivia steps out of her boots and you take off your Allbirds. There's a brand-ne
 
 October 2027
 
-You're on your daily video call with Olivia. It's still the best part of your day. Sometimes one of you has to cancel, but you just end up talking twice as long the next day.
+You're on your daily video call with Olivia. It's still the best part of your day. Last Monday you had to cancel — an emergency with the distilled reasoning model for the routine supply-chain tool calls. The day after, she talked twice as long, working her way through a scribbled list on a scrap of paper.
 
-"You've flown to London twice, and I've also flown to San Francisco twice."
+"We're certainly flying a lot to see each other."
 
 You nod. "That's true. I don't mind! Is it too much for you? I can fly over more often."
 
@@ -1272,7 +1272,7 @@ She laughs, the corners of her eyes crinkling. "Brilliant! I'd like to see what 
 
 February 2028
 
-Olivia's gone to parties with you, and she's met people on her own, too. Recently, she's seemed a bit down. She hasn't said anything to you, but it's important to bring it up with her. You wait until Saturday morning, halfway through your breakfast burritos.
+Olivia's gone to parties with you, and she's met people on her own, too. Recently, she's seemed a bit down. She hasn't said anything to you. You wait until Saturday morning, halfway through your breakfast burritos.
 
 "Do you not like San Fran that much? Would you rather be back in London?"
 
@@ -1280,7 +1280,7 @@ Olivia's gone to parties with you, and she's met people on her own, too. Recentl
 
 "You can tell me."
 
-Her shoulders drop a bit. "Yes, I can. I like it here, but sometimes it's a bit too much. Everyone is so intense."
+Her shoulders drop a bit. "Yes, I can. I like it here, but sometimes it's a bit too much. Remember that rave in Sydney? It feels like that all the time."
 
 She looks briefly out the window, then back at you. "I do prefer London to San Francisco. But I'd rather be here, with you, than doing long-distance in London."
 
@@ -1290,15 +1290,15 @@ You nod.
 
 August 2028
 
-The Series B was a month ago, but people are still feeling great. You've pulled Steve and Howard into the big conference room for an informal [meeting]. You take a deep breath as you prepare to go through your deck. You made fifty-three slides, but Olivia said that was too much, so you cut it down to fifty.
+The Series B was a month ago, but people are still feeling great. You've pulled Steve and Howard into the big conference room for an informal chat. You take a deep breath as you prepare to go through your deck. You made fifty-three slides, but Olivia said that was too much, so you cut it down to fifty.
 
 They lean back into their Herman Miller Aerons as you work through the slides. Slide five, executive summary. Slide nine: "We're seeing a lot more potential in the European market."
 
-Slide eighteen, you rattle off the figures: "Revenue from Europe grew from $200K to $500K in H1, implying an ARR of [Z per cent]. TAM is estimated at $4 billion, current penetration of [X]."
+Slide eighteen, you rattle off the figures: "Quarterly recurring revenue from Europe grew from $200K in Q1 to $500K in Q2, implying an ARR of $2 million. TAM is estimated at $4 billion, current penetration of 0.05%."
 
 You breeze past the country breakdowns, the top five enterprise prospects, the GDPR disclaimer. Slide fifty, Action Items: "We should consider setting up a London office to manage the Europe business."
 
-Steve and Howard look at each other. You [continue,] "Bootstrapping a new region is basically [doing a startup] all over again. We'll need someone with energy, agency, and initiative to head it. I think we should start looking for the right candidate."
+Steve and Howard look at each other. You keep going. "Bootstrapping a new region is basically like building a startup. We'll need someone with energy, agency, and initiative to head it. I think we should start looking for the right candidate."
 
 You swallow. Your heart's pounding, but you keep it together. "So, yeah. That's it. Thoughts?"
 
@@ -1306,7 +1306,7 @@ Howard nods slowly. "Very thorough. Well-researched. Okay, Jarvis, we'll need to
 
 Then both of them burst into laughter.
 
-Howard pushes his chair back and walks over to you. He [pats you firmly] on the shoulder. "We'll miss seeing you around the... San Fran... office."
+Howard pushes his chair back and walks over to you. "We'll miss seeing you around the... San Fran... office."
 
 He wraps both of his big arms around you, and pulls you in tight. He holds on for a long time. Then Steve steps in and hugs you just as tight.
 
