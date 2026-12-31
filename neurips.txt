@@ -86,7 +86,7 @@ Uh. Was that too much? You don't know what to say now.
 
 "Me too. It's nice to meet people." Olivia leans forward, extends her left arm, and pats you on the forearm with the tips of her fingers. Then she darts back and clasps her hands in her lap.
 
-The waitress is back, wheeling a three-level utility cart with two steaming bowls of bún bò Huế and two iced coffees on the top level. Huh, the coffees don't have that metal decanter thing on the top. Anyway. She plops them down in front of both of you. She wheels the cart away and comes back with a plate of shredded cabbage and aromatics, then leaves again.
+The waitress is back, wheeling a three-level utility cart with two steaming bowls of bún bò Huế and two iced coffees on the top level. Huh, the coffees don't have that metal decanter thing on the top. Anyway. She plops them down in front of both of you. She comes back with a plate of shredded cabbage and aromatics, then leaves again.
 
 "Haha, the food's arrived. Bon appetit!" You gesture to the noodles.
 
@@ -94,7 +94,21 @@ Olivia brushes a few strands of hair back and lifts some noodles onto her spoon,
 
 You eat the noodles. She eats the noodles. You explain that the dark cube is pork blood, which is highly authentic. Both of you give the pork blood a wide berth. The noodles taste good. You both finish the noodles.*
 
-You make a bit more small talk. The food's lightened the atmosphere, and conversation flows more easily now, like molasses on a hot day. She's a research scientist, doing something convoluted with neural networks. You tell her how you are experimenting with agentic workflows. You say engineering is very important, and that in our fast-paced digital age, the engineering needs to be prompt. She winces but agrees. She grew up in Leeds and moved to London a few years ago. You offer that you're an Arizona guy, in San Francisco to build. She seems to like your enthusiasm.
+The food's lightened the atmosphere. It's easier to say things now. "Did you like the noodles?"
+
+"Yes, I did. You?"
+
+"Me too. Um... I'm from San Fran."
+
+"Jolly good! I'm a research scientist. I look into mech-interp stuff."
+
+"Like the things where you look into the AI, right?"
+
+"...Yeah. What do you do?"
+
+"I'm the founding engineer at a Series A startup. We use agentic workflows to optimise supply chains. You know, in our fast-paced digital age, the engineering needs to be prompt."
+
+She winces but then nods her head. She says she grew up in Leeds and moved to London a few years ago. You offer that you're an Arizona guy, in San Francisco to build.
 
 Olivia glances at her brushed-steel smartwatch. "Shall we get back to the conference? What's the next one you want to attend?"
 
@@ -137,7 +151,9 @@ Olivia breathes out, a soft sigh. "This is beautiful. What a view."
 
 "Yes. I haven't seen anything like it. No wonder Sydney ranked fourth in the Economist Intelligence Unit's Global Liveability Index."
 
-"Exactly."
+"What were the first three?"
+
+"Uh..."
 
 ***
 
@@ -169,7 +185,7 @@ Olivia turns to you, her eyes twinkling. "Yeah. You know a lot about it?"
 
 Oh no. Oh no! You don't even know what feature absorption is. Maybe it means... features... being absorbed? Is that good or bad? Shit.
 
-Your throat's dry. You swallow. How long has your mouth been open? How long have your eyes been glazed, like an oversized ButterBoy cookie?
+Your throat's dry. You swallow. How long has your mouth been open? How long have your eyes been glazed?
 
 No time to overthink. Just get something out there. You turn to Olivia —
 
@@ -202,11 +218,13 @@ You say, "Yo-Chi is a popular Australian self-serve frozen yoghurt and açaí ch
 
 You get it anyway. They have huge paper bowls to trick you into getting more. You get a "tart original yoghurt", just a normal, untricked amount, and sprinkle on some blueberries and the pistachio sauce. You see Olivia has the same small amount, no toppings. Smart.
 
-She pays for them — you glimpse the words "barclaycard avios world elite mastercard" — and you sit down to eat in an indoor booth. She asks what you do at your startup. You tell her it just raised a Series A, you're the founding engineer, and you use agentic workflows to optimise supply chains, but really you just do anything, you have the most energy, agency, initiative, whatever you call it. "I could tell," she replies.
+She pays for them — you glimpse the words "barclaycard avios world elite mastercard" — and you sit down to eat in an indoor booth. She asks what it's like to work at your startup. You tell her that your title is founding engineer, but really you just do anything, you have the most energy, agency, initiative, whatever you call it.
+
+"I could tell," she replies.
 
 The yoghurt's average but the pistachio sauce is pretty good. You're really full now. Olivia's eaten half of hers but she's set her wooden spoon down.
 
-You walk back to the Hyatt, hand in hand. The stroll passes by in a flash as you talk about anything. At the lift, Olivia presses the call button. "Well... see you tomorrow?"
+You walk back, hand in hand, talking about anything. You've arrived at the Hyatt already. At the lift, Olivia presses the call button. "Well... see you tomorrow?"
 
 "Definitely."
 
@@ -247,7 +265,7 @@ You duck inside. This room is full of poster boards with people next to them. Yo
 
 You go to another demo — One Outcome, Many Steps — and it's about long-horizon tool-using LLM agents. Whatever. You pull out your phone and open NEURIPS SYDNEY: A SUGGESTED 7-DAY ITINERARY. It recommends lunch at Ho Jiak in Haymarket, an authentic Malaysian restaurant with traditional bak kut teh, Malaysian chilli crab, char koay teow, laksa, and Hainan chicken rice. While not cheap, the lunch specials are among the more affordable options, and you get what you pay for. Your legs take you there.
 
-The waitress leads you up a set of narrow wooden stairs, the steps a bit too high and a bit too shallow, even though there are empty tables on the ground floor. Maybe the upper level is a containment zone for lone diners. You order a char koay teow, the spicy wok fried flat rice noodles with seafood and Chinese sausage, and an iced teh tarik, a creamy milk tea that's widely considered to be the national drink of Malaysia. You sit alone and eat, your mind filled with agentic workflow facts. It tastes good. You head downstairs to the cashier and tap your card at the Tyro Pro Touch EFTPOS terminal.
+The waitress leads you up a set of narrow wooden stairs, the steps a bit too high and a bit too shallow, even though there are empty tables on the ground floor. Maybe the upper level is a containment zone for lone diners. You order some food. You sit alone and eat, your mind filled with agentic workflow facts. It tastes good. You head downstairs to the cashier and tap your card at the Tyro Pro Touch EFTPOS terminal.
 
 You walk the eight minutes back to the conference centre, marvelling at how the city centre is full of quality restaurants, unlike many other cities where it's usually overpriced crap since the good stuff gets priced out by the high rents. You smile as you realise this shows your commercial sense, which is different from Olivia's brilliance, but is still a totally valid kind of intelligence.
 
@@ -315,15 +333,13 @@ The sushi chef gives both of you a complimentary welcome sake and a layered box 
 
 Her expression softens. "That's so sweet, Jarvis."
 
-"Huh? I didn't even say hi to you, though."
+"I didn't even say hi to you, though."
 
-"That's exactly why you're so sweet. I like you because you're so... Jarvis, you know?"
+"That's exactly why you're so sweet."
 
-"I'm so Jarvis?"
+"Huh?"
 
-"Yeah. You're considerate."
-
-Your cheeks feel warm. You focus on the appetisers, enjoying the various textures and tastes. The chef follows up with a chawanmushi — the traditional Japanese steamed egg custard in a porcelain bowl — and then twelve pieces of premium sushi, matcha ice cream and Japanese melon. You eat the food and it tastes good.
+Your cheeks feel warm. You focus on the appetisers. The chef follows up with a chawanmushi — the traditional Japanese steamed egg custard in a porcelain bowl — and then twelve pieces of premium sushi, matcha ice cream and Japanese melon. You eat the food and it tastes good.
 
 Bill:
 [
@@ -348,7 +364,7 @@ It's almost empty at this hour, with a few patrons lingering in the restaurant a
 
 It's trendy in San Fran to avoid alcohol, but you think it's okay to have a bit tonight. "I'll have a screwdriver."
 
-She goes over to the bartender and comes back after ordering. The drinks arrive soon. You sip your drinks in silence, watching the street outside, listening to the background chatter and the roar of a sports car with a broken muffler passing by.
+She goes over to the bartender and comes back after ordering. The drinks arrive soon. You sip in silence, watching the street outside, listening to the background chatter and the roar of a sports car with a broken muffler passing by.
 
 She makes eye contact with you and holds it for several seconds. Her mouth opens partway, then closes. Then: "I was thinking about what happened with Alice and Bob earlier. Jarvis, you don't have to feel intimidated by my research. It's not as clever as you think. Most days, I just babysit the runs and stare at the loss curves."
 
@@ -484,7 +500,7 @@ Olivia dips a slice of salmon into the soy sauce and eats it. "I'm glad we didn'
 
 "I wanted to see if the guy making eyes at me was man enough to make a move."
 
-That's you. She means you. "Good thing he was."
+"Good thing he was."
 
 She smiles. "I'm going to have to admit to my mum that she was right."
 
@@ -534,7 +550,7 @@ You open your eyes. You're still smiling.
 
 "This is amazing. You have to try it. I'll take another bite and give you the rest."
 
-Her eyes close as she chews it. She seems to like it, too.
+Her eyes close as she chews it.
 
 The guide says to get ice cream at Cow & the Moon, so you take the rubbish to the bins and then walk inside. You get two scoops in a cup, this flavour and that flavour, and share the ice cream. Then you walk back the same way you came.
 
@@ -564,11 +580,9 @@ A proper shower under the rainfall showerhead. Wonderful, even though the drain 
 
 While waiting, you listen to Down Round, the number one podcast about tech business and culture from James “JR” Hennessy and Raph Dixon. You appreciate the sharp, irreverent, refreshingly Australian perspectives. "A huge thank you to our sponsors, Down Round, whose financial support has made this guide possible!" you proclaim to the empty hotel room.*
 
-Good cringe exposure therapy. Expands your luck surface area, that's what they say.
-
 You return to your laptop and press "1" to approve whatever your autonomous agents asked you to review. They're chugging along again.
 
-You doomscroll for a few hours. You stop doomscrolling and walk over to the VC mixer at Sora Rooftop Bar. It's on the ninth floor, one of those nice ones with the dark marble panels and warm lighting. They're going for that speakeasy vibe, or cocktail lounge vibe. It's noisy and techy, everyone in black Uniqlo T-shirts and khakis and Allbirds, and they're standing like they're flimsy, but bolted to the floor. You don't know how to describe it, but you recognise it.
+You doomscroll for a few hours. You stop doomscrolling and walk over to the VC mixer at Sora Rooftop Bar. It's on the ninth floor, one of those nice ones with the dark marble panels and warm lighting. It's noisy and techy, everyone in black Uniqlo T-shirts and khakis and Allbirds, and they're standing like they're flimsy, but bolted to the floor. You don't know how to describe it, but you recognise it.
 
 You check your calendar. This thing is hosted by some startup that had a $300 million Series A. That's a bit more than your Series A. You don't think about it too hard and get a wagyu tartare canapé and head out to the balcony for some fresh air.
 
@@ -714,17 +728,21 @@ The main hall is so big. Near the left side, you see a gaggle of young men in bl
 
 A lone woman mans the Cohere booth, where there's a pile of branded shirts out front. Only size XXS remains. You ask for one, saying to her that you might try and shrink yourself later. She doesn't ask any questions and hands it to you.
 
-The Apple booth has a demonstration of local agentic coding. It's on a MacBook Pro and four Mac Studios. Seems like a bother when the cloud is just there. Google, NVIDIA, and Microsoft are here too, the booth attendants slightly too eager. You're not big enough — yet — so you pass them by.
-
-The nerd corner is all speed-math, chess, brain teasers, all that big brain IOI stuff. There's a raffle for an expensive GPU, and you overhear people saying Carlsberg is going to play some exhibition chess games tomorrow. Not your scene, but good for them. You move on.
+The Apple booth has a demonstration of local agentic coding. It's on a MacBook Pro and four Mac Studios. Seems like a bother when the cloud is just there. Next is the nerd corner, full of speed-math, chess, brain teasers, all that big brain IOI stuff. There's a raffle for an expensive GPU, and you overhear people saying Carlsberg is going to play some exhibition chess games tomorrow. Not your scene, but good for them. You move on.
 
 This next section is all inference, nice. Runpod, Baseten, even Mistral AI. Those guys are still around? Fantastique! You chat with some of the people here. They're all happy to shoot the shit. A few other founders and startup people are milling around too, and you get to see what they're building. RL environments and agentic commerce are trending.
 
 You get talking with a bored booth attendant. He recites the numbers and specs. You tell him your use case and ask how you could bring down your hosting costs. He crosses his arms and recommends using their competitor.
 
-Hmm. He does seem to know his stuff. Maybe he'd be open to joining a promising Series A startup? You exchange numbers and make a note to tell Howard, the other cofounder. He's good with the people side of things.
+Hmm. He does seem to know his stuff. Maybe he'd be open to joining a promising Series A startup? You exchange numbers and step away. Then you message Howard, the other co-founder: "Came across a good engineer here."
 
-Great afternoon. You check your Garmin Fenix 8. Wow, it's already been three hours. Didn't feel like that at all. You go back to Crowne Plaza and flip open your laptop. Steve's already commented on your pull request. "It's a pretty big one. I'm getting my own AI to check it, we'll deploy it when it's done. We're looking at low six figures of annualised savings. Great work, Jarvis!"
+"Does he know we're recruiting?"
+
+"No."
+
+"Not yet. Send me the deets, I'll handle it."
+
+Great afternoon. You check the time. Wow, it's already been three hours. Didn't feel like that at all. You go back to Crowne Plaza and flip open your laptop. Steve's already commented on your pull request. "It's a pretty big one. I'm getting my own AI to check it, we'll deploy it when it's done. We're looking at low six figures of annualised savings. Great work, Jarvis!"
 
 Holy guacamole, it's real! You message Olivia about it right away, and then you pump your fist and do a victory shuffle across the carpet. Then you take a nice, long shower. Afterwards, you're still bouncing on the balls of your feet as you down a big glass of tap water.
 
@@ -745,7 +763,7 @@ Olivia's wearing her nice midi dress and earrings again — but with ballet flat
 
 "So I saw this talk about distilling frontier reasoning traces, and I figured it would help us, too. I mean, how often do you need a frontier model for a routine inventory restock?"
 
-"Mm-hmm." Olivia's turned completely towards you, looking at you intently with those big brown eyes. God, you've never felt so seen.
+"Mm-hmm." Olivia's turned completely towards you, looking at you intently with those big brown eyes.
 
 "So I told Steve, our technical founder, about it and he said I could go ahead. Inference is really expensive so every bit counts."
 
@@ -783,7 +801,17 @@ You see Olivia swallow hard. "Fascinating. Wonder what Steve will think?"
 
 "Wow..." She's so impressed that she's speechless. You really like sharing things with her.
 
-The food arrives, one course after another, and it's really good. You give some of your food to Olivia to taste, and she gives some of hers for you to taste. It's more French than Japanese but the Japanese additions enhance the French things. Halfway through the main course, she says, "You really know how to ship fast." You love that Olivia's so perceptive. 
+The food arrives, one course after another, and it's really good. You give some of your food to Olivia to taste, and she gives some of hers for you to taste. It's more French than Japanese but the Japanese additions enhance the French things.
+
+Halfway through the main course, she says, "You really know how to ship fast. But do the customers mind? What if a shipping container goes to the wrong warehouse?"
+
+"Oh, they always have final say, and someone makes sure it's right before it goes out."
+
+"What if they make a mistake?"
+
+"Well, they're supposed to check, so ultimately they would be liable. We'd probably give them a free month's subscription to keep them happy, though."
+
+"I see."
 
 Dessert's served. Olivia rubs her chin and looks up towards the ceiling. "We'd never accept a pull request that big. But it's different at a startup, right? Every day counts. Tech debt doesn't matter if you run out of money."
 
@@ -824,7 +852,7 @@ December 9 — Afterparty
 
 The Uber drops you off in Marrickville, at Sydney Street. It's weird to name a street like that, isn't it? You don't recall seeing San Fran Street back home.
 
-It's dark and you're outside a narrow grey-white building. There's a bulky guard at the door who looks kind of intimidating. You take Olivia's hand and walk up confidently, flash a smile, and show him your tickets. He waves you through. At the end of the corridor, a woman at a table checks your tickets again. Behind her, a tall man tells you to subscribe to the Down Round podcast as you enter.
+It's dark and you're outside a narrow grey-white building. There's a bulky guard at the door who looks kind of intimidating. You take Olivia's hand and walk up confidently, flash a smile, and show him your tickets. He waves you through. At the end of the corridor, a woman at a table checks your tickets again.
 
 The dance floor is right past the reception. The sound hits you first: electronic music from a DJ, the kind of music with the thumping beats. It's as dark as outside, but with neon green lighting, more Tron than Cyberpunk vibes, and smoky. The air's pretty cool even though it's fairly packed, probably more than a hundred people dancing, slightly more men than women, all young.
 
@@ -856,7 +884,15 @@ A woman with blue highlights gives a thumbs-up. "I took the ferry to Manly. Amaz
 
 The buzzcut man blinks. "Oh, I assumed you were from SF too... never mind. How are you liking NeurIPS? Found any good restaurants?"
 
-You recommend NEURIPS SYDNEY: A SUGGESTED 7-DAY ITINERARY to them, then cross to another group. This one's all startups. One guy's building an agentic workflow for walking your dog, while another one's crafting bowling balls with real-time AI-native gyroscopes. Olivia opens her mouth to say something, but then closes it again. You tell them about your agentic workflows for optimising supply chains, and they seem suitably impressed.
+You recommend NEURIPS SYDNEY: A SUGGESTED 7-DAY ITINERARY to them, then cross to another group. This one's all startups. One guy's building an agentic workflow for walking your dog, while another one's crafting bowling balls with real-time AI-native gyroscopes. 
+
+"I used to go bowling on weekends. I played in a recreational league with my dad," Olivia says.
+
+"Nice! How much did you spend per visit? What was the ratio of spending on lane hire and refreshments?"
+
+"Um... I don't quite remember." She opens her mouth to say something more, but then closes it again.
+
+You join in and tell them about your agentic workflows for optimising supply chains, and they seem suitably impressed.
 
 Olivia pats you on the forearm. You ask her if she wants to head back, and she does, so you get an Uber back to Crowne Plaza.
 
@@ -1023,7 +1059,7 @@ Note: I can't watch this any more.
 
 December 11 — Lunch
 
-WEE-WOO-WEE-WOO-WOOOOOOP! You awake with a jolt. Your phone keeps wailing. You reach over, mute it, and look at the notification:
+WEE-WOO-WEE-WOO-WOOOOOOP! You wake with a jolt. Your phone keeps wailing. You reach over, mute it, and look at the notification:
 
 	NEURIPS SYDNEY: A SUGGESTED 7-DAY ITINERARY
 	"IF YOU MESS THIS UP, I WILL KICK YOUR ARSE. GET IT TOGETHER."
@@ -1134,7 +1170,7 @@ She smiles, for a moment. "I didn't know what to do. My dad was online, so I cal
 
 "I said, I went back to his hotel room one night. He proudly informed me that he untucked the bedsheets so I would feel more comfortable."
 
-She remembered that.
+You do remember saying that.
 
 "I asked my dad what I should do. He said, Olivia, follow your heart."
 
@@ -1170,7 +1206,7 @@ As the car makes its way to the airport, you ask her about yesterday's workshop.
 
 "Right. Gladly. So you've trained an SAE and you find a latent that fires on words starting with the letter A. But then you test it on 'apple', and it doesn't fire. Because the SAE also has a separate latent just for 'apple', and since we don't want to have too many latents firing at once, the 'apple' latent absorbs the 'starts with A' latent. Right? Your 'starts with A' detector is actually full of gaps because of this."
 
-You... think you get it? Maybe. She's very good at explaining things.
+You... think you get it? Maybe.
 
 "At the workshop they were arguing about Matryoshka SAEs. Like those Russian dolls, with smaller sets of latents nested inside bigger ones. The smallest doll doesn't have room for the rarer latents like 'apple', so it has to learn 'starts with A' properly."
 
@@ -1304,7 +1340,9 @@ You swallow. Your heart's pounding, but you keep it together. "So, yeah. That's 
 
 Howard nods slowly. "Very thorough. Well-researched. Okay, Jarvis, we'll need to search hard for this person. We'll really need to rack our brains to think of someone suitable."
 
-Then both of them burst into laughter.
+"Maybe me? I could do it?"
+
+Both of them burst into laughter.
 
 Howard pushes his chair back and walks over to you. "We'll miss seeing you around the... San Fran... office."
 
